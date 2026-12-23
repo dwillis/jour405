@@ -1,0 +1,1376 @@
+date,offense,first_count,final_count
+2026-03-01,Assault,2,3
+2026-03-01,Domestic Violence,3,4
+2026-03-01,Robbery,0,0
+2026-03-01,Stolen Vehicle,2,10
+2026-03-01,Theft from Auto,1,10
+2026-03-02,Assault,5,5
+2026-03-02,Domestic Violence,2,2
+2026-03-02,Robbery,0,0
+2026-03-02,Stolen Vehicle,8,10
+2026-03-02,Theft from Auto,13,13
+2026-03-03,Assault,6,7
+2026-03-03,Domestic Violence,3,3
+2026-03-03,Robbery,1,1
+2026-03-03,Stolen Vehicle,4,6
+2026-03-03,Theft from Auto,3,8
+2026-03-04,Assault,1,1
+2026-03-04,Domestic Violence,2,6
+2026-03-04,Robbery,1,1
+2026-03-04,Stolen Vehicle,8,16
+2026-03-04,Theft from Auto,3,12
+2026-03-05,Assault,4,4
+2026-03-05,Domestic Violence,4,6
+2026-03-05,Robbery,1,1
+2026-03-05,Stolen Vehicle,3,10
+2026-03-05,Theft from Auto,1,8
+2026-03-06,Assault,0,1
+2026-03-06,Domestic Violence,4,6
+2026-03-06,Robbery,2,2
+2026-03-06,Stolen Vehicle,4,15
+2026-03-06,Theft from Auto,1,5
+2026-03-07,Assault,5,7
+2026-03-07,Domestic Violence,3,4
+2026-03-07,Robbery,1,1
+2026-03-07,Stolen Vehicle,5,10
+2026-03-07,Theft from Auto,2,9
+2026-03-08,Assault,5,7
+2026-03-08,Domestic Violence,8,8
+2026-03-08,Robbery,3,3
+2026-03-08,Stolen Vehicle,2,6
+2026-03-08,Theft from Auto,4,11
+2026-03-09,Assault,3,4
+2026-03-09,Domestic Violence,1,1
+2026-03-09,Robbery,0,0
+2026-03-09,Stolen Vehicle,5,12
+2026-03-09,Theft from Auto,4,29
+2026-03-10,Assault,1,2
+2026-03-10,Domestic Violence,2,3
+2026-03-10,Robbery,0,0
+2026-03-10,Stolen Vehicle,2,7
+2026-03-10,Theft from Auto,5,20
+2026-03-11,Assault,5,6
+2026-03-11,Domestic Violence,1,1
+2026-03-11,Robbery,3,3
+2026-03-11,Stolen Vehicle,4,12
+2026-03-11,Theft from Auto,7,14
+2026-03-12,Assault,3,2
+2026-03-12,Domestic Violence,2,2
+2026-03-12,Robbery,1,2
+2026-03-12,Stolen Vehicle,8,13
+2026-03-12,Theft from Auto,0,4
+2026-03-13,Assault,2,3
+2026-03-13,Domestic Violence,2,4
+2026-03-13,Robbery,1,1
+2026-03-13,Stolen Vehicle,8,11
+2026-03-13,Theft from Auto,2,10
+2026-03-14,Assault,4,4
+2026-03-14,Domestic Violence,2,2
+2026-03-14,Robbery,0,0
+2026-03-14,Stolen Vehicle,6,10
+2026-03-14,Theft from Auto,3,10
+2026-03-15,Assault,4,5
+2026-03-15,Domestic Violence,3,3
+2026-03-15,Robbery,1,0
+2026-03-15,Stolen Vehicle,6,15
+2026-03-15,Theft from Auto,4,9
+2026-03-16,Assault,4,5
+2026-03-16,Domestic Violence,3,3
+2026-03-16,Robbery,0,0
+2026-03-16,Stolen Vehicle,6,11
+2026-03-16,Theft from Auto,1,8
+2026-03-17,Assault,10,9
+2026-03-17,Domestic Violence,3,3
+2026-03-17,Robbery,0,0
+2026-03-17,Stolen Vehicle,6,16
+2026-03-17,Theft from Auto,5,10
+2026-03-18,Assault,5,5
+2026-03-18,Domestic Violence,4,5
+2026-03-18,Robbery,1,1
+2026-03-18,Stolen Vehicle,9,17
+2026-03-18,Theft from Auto,0,5
+2026-03-19,Assault,1,2
+2026-03-19,Domestic Violence,3,3
+2026-03-19,Robbery,1,1
+2026-03-19,Stolen Vehicle,6,9
+2026-03-19,Theft from Auto,2,7
+2026-03-20,Assault,7,7
+2026-03-20,Domestic Violence,5,7
+2026-03-20,Robbery,1,1
+2026-03-20,Stolen Vehicle,6,17
+2026-03-20,Theft from Auto,10,22
+2026-03-21,Assault,6,6
+2026-03-21,Domestic Violence,1,2
+2026-03-21,Robbery,1,1
+2026-03-21,Stolen Vehicle,5,17
+2026-03-21,Theft from Auto,6,15
+2026-03-22,Assault,6,6
+2026-03-22,Domestic Violence,4,6
+2026-03-22,Robbery,1,1
+2026-03-22,Stolen Vehicle,6,10
+2026-03-22,Theft from Auto,3,8
+2026-03-23,Assault,1,1
+2026-03-23,Domestic Violence,5,5
+2026-03-23,Robbery,1,1
+2026-03-23,Stolen Vehicle,7,11
+2026-03-23,Theft from Auto,2,10
+2026-03-24,Assault,2,4
+2026-03-24,Domestic Violence,4,4
+2026-03-24,Robbery,0,1
+2026-03-24,Stolen Vehicle,6,10
+2026-03-24,Theft from Auto,1,5
+2026-03-25,Assault,3,3
+2026-03-25,Domestic Violence,1,1
+2026-03-25,Robbery,2,2
+2026-03-25,Stolen Vehicle,0,4
+2026-03-25,Theft from Auto,3,9
+2026-03-26,Assault,5,5
+2026-03-26,Domestic Violence,2,2
+2026-03-26,Robbery,2,2
+2026-03-26,Stolen Vehicle,1,7
+2026-03-26,Theft from Auto,5,9
+2026-03-27,Assault,5,5
+2026-03-27,Domestic Violence,2,3
+2026-03-27,Robbery,1,1
+2026-03-27,Stolen Vehicle,3,7
+2026-03-27,Theft from Auto,2,8
+2026-03-28,Assault,1,3
+2026-03-28,Domestic Violence,3,4
+2026-03-28,Robbery,0,0
+2026-03-28,Stolen Vehicle,12,13
+2026-03-28,Theft from Auto,7,10
+2026-03-29,Assault,4,5
+2026-03-29,Domestic Violence,4,4
+2026-03-29,Robbery,0,0
+2026-03-29,Stolen Vehicle,6,16
+2026-03-29,Theft from Auto,6,18
+2026-03-30,Assault,2,3
+2026-03-30,Domestic Violence,3,4
+2026-03-30,Robbery,1,1
+2026-03-30,Stolen Vehicle,12,21
+2026-03-30,Theft from Auto,9,18
+2026-03-31,Assault,5,5
+2026-03-31,Domestic Violence,2,2
+2026-03-31,Robbery,1,1
+2026-03-31,Stolen Vehicle,6,14
+2026-03-31,Theft from Auto,4,9
+2026-04-01,Assault,1,1
+2026-04-01,Domestic Violence,3,3
+2026-04-01,Robbery,0,0
+2026-04-01,Stolen Vehicle,6,10
+2026-04-01,Theft from Auto,7,12
+2026-04-02,Assault,1,3
+2026-04-02,Domestic Violence,3,3
+2026-04-02,Robbery,0,0
+2026-04-02,Stolen Vehicle,8,11
+2026-04-02,Theft from Auto,4,18
+2026-04-03,Assault,3,4
+2026-04-03,Domestic Violence,3,5
+2026-04-03,Robbery,0,0
+2026-04-03,Stolen Vehicle,2,8
+2026-04-03,Theft from Auto,2,6
+2026-04-04,Assault,3,4
+2026-04-04,Domestic Violence,2,2
+2026-04-04,Robbery,0,1
+2026-04-04,Stolen Vehicle,3,6
+2026-04-04,Theft from Auto,1,8
+2026-04-05,Assault,4,4
+2026-04-05,Domestic Violence,4,6
+2026-04-05,Robbery,0,0
+2026-04-05,Stolen Vehicle,4,7
+2026-04-05,Theft from Auto,5,9
+2026-04-06,Assault,5,5
+2026-04-06,Domestic Violence,1,3
+2026-04-06,Robbery,0,0
+2026-04-06,Stolen Vehicle,4,10
+2026-04-06,Theft from Auto,4,14
+2026-04-07,Assault,3,3
+2026-04-07,Domestic Violence,3,3
+2026-04-07,Robbery,0,0
+2026-04-07,Stolen Vehicle,6,7
+2026-04-07,Theft from Auto,2,11
+2026-04-08,Assault,2,2
+2026-04-08,Domestic Violence,4,5
+2026-04-08,Robbery,1,1
+2026-04-08,Stolen Vehicle,5,13
+2026-04-08,Theft from Auto,2,9
+2026-04-09,Assault,0,0
+2026-04-09,Domestic Violence,1,2
+2026-04-09,Robbery,0,0
+2026-04-09,Stolen Vehicle,6,9
+2026-04-09,Theft from Auto,2,8
+2026-04-10,Assault,6,8
+2026-04-10,Domestic Violence,1,2
+2026-04-10,Robbery,1,2
+2026-04-10,Stolen Vehicle,8,19
+2026-04-10,Theft from Auto,1,7
+2026-04-11,Assault,6,6
+2026-04-11,Domestic Violence,1,1
+2026-04-11,Robbery,2,2
+2026-04-11,Stolen Vehicle,8,11
+2026-04-11,Theft from Auto,1,9
+2026-04-12,Assault,5,8
+2026-04-12,Domestic Violence,4,4
+2026-04-12,Robbery,0,0
+2026-04-12,Stolen Vehicle,2,6
+2026-04-12,Theft from Auto,6,8
+2026-04-13,Assault,4,5
+2026-04-13,Domestic Violence,1,1
+2026-04-13,Robbery,0,0
+2026-04-13,Stolen Vehicle,6,10
+2026-04-13,Theft from Auto,3,6
+2026-04-14,Assault,2,2
+2026-04-14,Domestic Violence,2,2
+2026-04-14,Robbery,0,0
+2026-04-14,Stolen Vehicle,6,13
+2026-04-14,Theft from Auto,3,9
+2026-04-15,Assault,1,1
+2026-04-15,Domestic Violence,3,3
+2026-04-15,Robbery,0,0
+2026-04-15,Stolen Vehicle,5,9
+2026-04-15,Theft from Auto,1,6
+2026-04-16,Assault,8,9
+2026-04-16,Domestic Violence,3,3
+2026-04-16,Robbery,2,2
+2026-04-16,Stolen Vehicle,4,10
+2026-04-16,Theft from Auto,5,8
+2026-04-17,Assault,4,4
+2026-04-17,Domestic Violence,2,2
+2026-04-17,Robbery,1,1
+2026-04-17,Stolen Vehicle,5,10
+2026-04-17,Theft from Auto,11,13
+2026-04-18,Assault,4,5
+2026-04-18,Domestic Violence,2,2
+2026-04-18,Robbery,0,0
+2026-04-18,Stolen Vehicle,10,11
+2026-04-18,Theft from Auto,5,9
+2026-04-19,Assault,5,9
+2026-04-19,Domestic Violence,2,2
+2026-04-19,Robbery,0,1
+2026-04-19,Stolen Vehicle,4,10
+2026-04-19,Theft from Auto,6,13
+2026-04-20,Assault,5,8
+2026-04-20,Domestic Violence,1,2
+2026-04-20,Robbery,1,1
+2026-04-20,Stolen Vehicle,3,9
+2026-04-20,Theft from Auto,0,5
+2026-04-21,Assault,4,4
+2026-04-21,Domestic Violence,1,1
+2026-04-21,Robbery,1,1
+2026-04-21,Stolen Vehicle,5,8
+2026-04-21,Theft from Auto,3,12
+2026-04-22,Assault,2,2
+2026-04-22,Domestic Violence,3,4
+2026-04-22,Robbery,0,0
+2026-04-22,Stolen Vehicle,3,8
+2026-04-22,Theft from Auto,2,4
+2026-04-23,Assault,9,9
+2026-04-23,Domestic Violence,0,1
+2026-04-23,Robbery,1,1
+2026-04-23,Stolen Vehicle,4,15
+2026-04-23,Theft from Auto,4,6
+2026-04-24,Assault,2,3
+2026-04-24,Domestic Violence,3,4
+2026-04-24,Robbery,0,0
+2026-04-24,Stolen Vehicle,4,9
+2026-04-24,Theft from Auto,2,6
+2026-04-25,Assault,1,1
+2026-04-25,Domestic Violence,6,6
+2026-04-25,Robbery,0,0
+2026-04-25,Stolen Vehicle,3,6
+2026-04-25,Theft from Auto,3,5
+2026-04-26,Assault,5,6
+2026-04-26,Domestic Violence,2,2
+2026-04-26,Robbery,0,1
+2026-04-26,Stolen Vehicle,2,7
+2026-04-26,Theft from Auto,4,10
+2026-04-27,Assault,4,4
+2026-04-27,Domestic Violence,3,4
+2026-04-27,Robbery,1,1
+2026-04-27,Stolen Vehicle,10,11
+2026-04-27,Theft from Auto,6,6
+2026-04-28,Assault,5,6
+2026-04-28,Domestic Violence,3,2
+2026-04-28,Robbery,2,2
+2026-04-28,Stolen Vehicle,2,7
+2026-04-28,Theft from Auto,2,7
+2026-04-29,Assault,4,6
+2026-04-29,Domestic Violence,2,2
+2026-04-29,Robbery,0,0
+2026-04-29,Stolen Vehicle,1,5
+2026-04-29,Theft from Auto,6,11
+2026-04-30,Assault,4,6
+2026-04-30,Domestic Violence,4,4
+2026-04-30,Robbery,1,1
+2026-04-30,Stolen Vehicle,5,9
+2026-04-30,Theft from Auto,6,13
+2026-05-01,Assault,6,8
+2026-05-01,Domestic Violence,2,3
+2026-05-01,Robbery,2,2
+2026-05-01,Stolen Vehicle,3,8
+2026-05-01,Theft from Auto,5,14
+2026-05-02,Assault,1,2
+2026-05-02,Domestic Violence,2,2
+2026-05-02,Robbery,1,1
+2026-05-02,Stolen Vehicle,3,11
+2026-05-02,Theft from Auto,2,9
+2026-05-03,Assault,4,4
+2026-05-03,Domestic Violence,5,8
+2026-05-03,Robbery,2,2
+2026-05-03,Stolen Vehicle,8,16
+2026-05-03,Theft from Auto,1,7
+2026-05-04,Assault,4,4
+2026-05-04,Domestic Violence,4,4
+2026-05-04,Robbery,0,0
+2026-05-04,Stolen Vehicle,9,14
+2026-05-04,Theft from Auto,8,9
+2026-05-05,Assault,5,5
+2026-05-05,Domestic Violence,5,6
+2026-05-05,Robbery,1,1
+2026-05-05,Stolen Vehicle,3,11
+2026-05-05,Theft from Auto,0,7
+2026-05-06,Assault,4,4
+2026-05-06,Domestic Violence,4,4
+2026-05-06,Robbery,1,1
+2026-05-06,Stolen Vehicle,5,10
+2026-05-06,Theft from Auto,12,21
+2026-05-07,Assault,4,6
+2026-05-07,Domestic Violence,1,2
+2026-05-07,Robbery,0,0
+2026-05-07,Stolen Vehicle,4,12
+2026-05-07,Theft from Auto,4,8
+2026-05-08,Assault,2,2
+2026-05-08,Domestic Violence,2,4
+2026-05-08,Robbery,0,0
+2026-05-08,Stolen Vehicle,6,8
+2026-05-08,Theft from Auto,3,12
+2026-05-09,Assault,5,6
+2026-05-09,Domestic Violence,3,4
+2026-05-09,Robbery,1,1
+2026-05-09,Stolen Vehicle,7,15
+2026-05-09,Theft from Auto,4,16
+2026-05-10,Assault,2,1
+2026-05-10,Domestic Violence,3,3
+2026-05-10,Robbery,0,1
+2026-05-10,Stolen Vehicle,2,3
+2026-05-10,Theft from Auto,2,9
+2026-05-11,Assault,9,7
+2026-05-11,Domestic Violence,3,5
+2026-05-11,Robbery,2,2
+2026-05-11,Stolen Vehicle,3,7
+2026-05-11,Theft from Auto,3,8
+2026-05-12,Assault,1,2
+2026-05-12,Domestic Violence,4,5
+2026-05-12,Robbery,1,1
+2026-05-12,Stolen Vehicle,4,7
+2026-05-12,Theft from Auto,2,8
+2026-05-13,Assault,2,5
+2026-05-13,Domestic Violence,4,5
+2026-05-13,Robbery,5,4
+2026-05-13,Stolen Vehicle,4,13
+2026-05-13,Theft from Auto,1,8
+2026-05-14,Assault,4,6
+2026-05-14,Domestic Violence,2,3
+2026-05-14,Robbery,2,2
+2026-05-14,Stolen Vehicle,6,10
+2026-05-14,Theft from Auto,5,9
+2026-05-15,Assault,1,5
+2026-05-15,Domestic Violence,2,2
+2026-05-15,Robbery,0,2
+2026-05-15,Stolen Vehicle,5,10
+2026-05-15,Theft from Auto,3,8
+2026-05-16,Assault,0,3
+2026-05-16,Domestic Violence,6,6
+2026-05-16,Robbery,1,1
+2026-05-16,Stolen Vehicle,7,12
+2026-05-16,Theft from Auto,6,6
+2026-05-17,Assault,2,5
+2026-05-17,Domestic Violence,2,3
+2026-05-17,Robbery,0,0
+2026-05-17,Stolen Vehicle,9,18
+2026-05-17,Theft from Auto,4,13
+2026-05-18,Assault,3,5
+2026-05-18,Domestic Violence,1,1
+2026-05-18,Robbery,2,2
+2026-05-18,Stolen Vehicle,4,9
+2026-05-18,Theft from Auto,2,7
+2026-05-19,Assault,3,3
+2026-05-19,Domestic Violence,0,0
+2026-05-19,Robbery,1,2
+2026-05-19,Stolen Vehicle,1,6
+2026-05-19,Theft from Auto,1,16
+2026-05-20,Assault,4,4
+2026-05-20,Domestic Violence,2,2
+2026-05-20,Robbery,0,2
+2026-05-20,Stolen Vehicle,5,8
+2026-05-20,Theft from Auto,2,13
+2026-05-21,Assault,3,3
+2026-05-21,Domestic Violence,1,1
+2026-05-21,Robbery,3,2
+2026-05-21,Stolen Vehicle,5,8
+2026-05-21,Theft from Auto,3,10
+2026-05-22,Assault,4,5
+2026-05-22,Domestic Violence,3,6
+2026-05-22,Robbery,1,1
+2026-05-22,Stolen Vehicle,8,10
+2026-05-22,Theft from Auto,3,13
+2026-05-23,Assault,1,4
+2026-05-23,Domestic Violence,7,7
+2026-05-23,Robbery,1,2
+2026-05-23,Stolen Vehicle,5,11
+2026-05-23,Theft from Auto,2,7
+2026-05-24,Assault,3,3
+2026-05-24,Domestic Violence,4,5
+2026-05-24,Robbery,0,0
+2026-05-24,Stolen Vehicle,2,11
+2026-05-24,Theft from Auto,5,10
+2026-05-25,Assault,8,8
+2026-05-25,Domestic Violence,2,2
+2026-05-25,Robbery,1,1
+2026-05-25,Stolen Vehicle,4,7
+2026-05-25,Theft from Auto,5,10
+2026-05-26,Assault,2,2
+2026-05-26,Domestic Violence,0,0
+2026-05-26,Robbery,1,1
+2026-05-26,Stolen Vehicle,4,7
+2026-05-26,Theft from Auto,7,16
+2026-05-27,Assault,1,1
+2026-05-27,Domestic Violence,2,3
+2026-05-27,Robbery,1,2
+2026-05-27,Stolen Vehicle,7,9
+2026-05-27,Theft from Auto,4,17
+2026-05-28,Assault,3,4
+2026-05-28,Domestic Violence,1,1
+2026-05-28,Robbery,1,1
+2026-05-28,Stolen Vehicle,4,14
+2026-05-28,Theft from Auto,3,10
+2026-05-29,Assault,3,3
+2026-05-29,Domestic Violence,3,3
+2026-05-29,Robbery,0,0
+2026-05-29,Stolen Vehicle,12,13
+2026-05-29,Theft from Auto,9,12
+2026-05-30,Assault,2,3
+2026-05-30,Domestic Violence,3,5
+2026-05-30,Robbery,3,3
+2026-05-30,Stolen Vehicle,5,16
+2026-05-30,Theft from Auto,3,8
+2026-05-31,Assault,2,3
+2026-05-31,Domestic Violence,4,5
+2026-05-31,Robbery,2,2
+2026-05-31,Stolen Vehicle,8,11
+2026-05-31,Theft from Auto,3,7
+2026-06-01,Assault,1,3
+2026-06-01,Domestic Violence,5,6
+2026-06-01,Robbery,1,1
+2026-06-01,Stolen Vehicle,8,13
+2026-06-01,Theft from Auto,1,14
+2026-06-02,Assault,3,2
+2026-06-02,Domestic Violence,2,4
+2026-06-02,Robbery,1,2
+2026-06-02,Stolen Vehicle,5,10
+2026-06-02,Theft from Auto,1,10
+2026-06-03,Assault,5,7
+2026-06-03,Domestic Violence,4,5
+2026-06-03,Robbery,0,0
+2026-06-03,Stolen Vehicle,6,9
+2026-06-03,Theft from Auto,5,14
+2026-06-04,Assault,6,6
+2026-06-04,Domestic Violence,4,6
+2026-06-04,Robbery,1,1
+2026-06-04,Stolen Vehicle,2,9
+2026-06-04,Theft from Auto,1,9
+2026-06-05,Assault,1,1
+2026-06-05,Domestic Violence,4,6
+2026-06-05,Robbery,0,0
+2026-06-05,Stolen Vehicle,3,4
+2026-06-05,Theft from Auto,4,13
+2026-06-06,Assault,3,5
+2026-06-06,Domestic Violence,1,2
+2026-06-06,Robbery,0,0
+2026-06-06,Stolen Vehicle,3,7
+2026-06-06,Theft from Auto,3,5
+2026-06-07,Assault,5,8
+2026-06-07,Domestic Violence,5,5
+2026-06-07,Robbery,2,4
+2026-06-07,Stolen Vehicle,5,9
+2026-06-07,Theft from Auto,0,5
+2026-06-08,Assault,3,3
+2026-06-08,Domestic Violence,1,2
+2026-06-08,Robbery,0,0
+2026-06-08,Stolen Vehicle,10,9
+2026-06-08,Theft from Auto,7,7
+2026-06-09,Assault,5,6
+2026-06-09,Domestic Violence,0,0
+2026-06-09,Robbery,0,0
+2026-06-09,Stolen Vehicle,3,11
+2026-06-09,Theft from Auto,4,4
+2026-06-10,Assault,3,5
+2026-06-10,Domestic Violence,2,2
+2026-06-10,Robbery,0,0
+2026-06-10,Stolen Vehicle,2,5
+2026-06-10,Theft from Auto,6,12
+2026-06-11,Assault,3,3
+2026-06-11,Domestic Violence,4,4
+2026-06-11,Robbery,1,1
+2026-06-11,Stolen Vehicle,13,15
+2026-06-11,Theft from Auto,17,20
+2026-06-12,Assault,5,5
+2026-06-12,Domestic Violence,4,4
+2026-06-12,Robbery,0,0
+2026-06-12,Stolen Vehicle,10,20
+2026-06-12,Theft from Auto,5,20
+2026-06-13,Assault,2,4
+2026-06-13,Domestic Violence,6,6
+2026-06-13,Robbery,0,0
+2026-06-13,Stolen Vehicle,2,5
+2026-06-13,Theft from Auto,3,8
+2026-06-14,Assault,7,7
+2026-06-14,Domestic Violence,5,6
+2026-06-14,Robbery,4,4
+2026-06-14,Stolen Vehicle,4,10
+2026-06-14,Theft from Auto,1,9
+2026-06-15,Assault,4,5
+2026-06-15,Domestic Violence,2,2
+2026-06-15,Robbery,1,1
+2026-06-15,Stolen Vehicle,5,9
+2026-06-15,Theft from Auto,1,5
+2026-06-16,Assault,3,4
+2026-06-16,Domestic Violence,2,2
+2026-06-16,Robbery,1,1
+2026-06-16,Stolen Vehicle,3,8
+2026-06-16,Theft from Auto,2,6
+2026-06-17,Assault,3,3
+2026-06-17,Domestic Violence,5,5
+2026-06-17,Robbery,0,0
+2026-06-17,Stolen Vehicle,3,10
+2026-06-17,Theft from Auto,2,10
+2026-06-18,Assault,7,8
+2026-06-18,Domestic Violence,4,4
+2026-06-18,Robbery,0,0
+2026-06-18,Stolen Vehicle,1,10
+2026-06-18,Theft from Auto,6,12
+2026-06-19,Assault,3,5
+2026-06-19,Domestic Violence,5,5
+2026-06-19,Robbery,1,1
+2026-06-19,Stolen Vehicle,5,12
+2026-06-19,Theft from Auto,3,6
+2026-06-20,Assault,4,4
+2026-06-20,Domestic Violence,4,4
+2026-06-20,Robbery,1,2
+2026-06-20,Stolen Vehicle,5,11
+2026-06-20,Theft from Auto,7,14
+2026-06-21,Assault,0,1
+2026-06-21,Domestic Violence,7,7
+2026-06-21,Robbery,0,0
+2026-06-21,Stolen Vehicle,4,10
+2026-06-21,Theft from Auto,4,14
+2026-06-22,Assault,2,3
+2026-06-22,Domestic Violence,3,4
+2026-06-22,Robbery,1,1
+2026-06-22,Stolen Vehicle,4,12
+2026-06-22,Theft from Auto,1,13
+2026-06-23,Assault,3,4
+2026-06-23,Domestic Violence,2,3
+2026-06-23,Robbery,1,1
+2026-06-23,Stolen Vehicle,8,20
+2026-06-23,Theft from Auto,6,8
+2026-06-24,Assault,2,4
+2026-06-24,Domestic Violence,0,0
+2026-06-24,Robbery,1,1
+2026-06-24,Stolen Vehicle,5,12
+2026-06-24,Theft from Auto,4,11
+2026-06-25,Assault,5,8
+2026-06-25,Domestic Violence,2,3
+2026-06-25,Robbery,1,1
+2026-06-25,Stolen Vehicle,5,10
+2026-06-25,Theft from Auto,8,21
+2026-06-26,Assault,3,3
+2026-06-26,Domestic Violence,3,4
+2026-06-26,Robbery,2,2
+2026-06-26,Stolen Vehicle,8,14
+2026-06-26,Theft from Auto,11,18
+2026-06-27,Assault,4,4
+2026-06-27,Domestic Violence,5,5
+2026-06-27,Robbery,1,1
+2026-06-27,Stolen Vehicle,2,6
+2026-06-27,Theft from Auto,4,13
+2026-06-28,Assault,1,4
+2026-06-28,Domestic Violence,10,12
+2026-06-28,Robbery,2,2
+2026-06-28,Stolen Vehicle,3,9
+2026-06-28,Theft from Auto,5,14
+2026-06-29,Assault,1,1
+2026-06-29,Domestic Violence,1,1
+2026-06-29,Robbery,1,1
+2026-06-29,Stolen Vehicle,16,17
+2026-06-29,Theft from Auto,12,15
+2026-06-30,Assault,1,1
+2026-06-30,Domestic Violence,0,1
+2026-06-30,Robbery,3,3
+2026-06-30,Stolen Vehicle,4,10
+2026-06-30,Theft from Auto,2,8
+2026-07-01,Assault,1,1
+2026-07-01,Domestic Violence,3,3
+2026-07-01,Robbery,1,1
+2026-07-01,Stolen Vehicle,10,11
+2026-07-01,Theft from Auto,12,13
+2026-07-02,Assault,5,5
+2026-07-02,Domestic Violence,1,2
+2026-07-02,Robbery,1,1
+2026-07-02,Stolen Vehicle,6,11
+2026-07-02,Theft from Auto,2,14
+2026-07-03,Assault,2,4
+2026-07-03,Domestic Violence,4,6
+2026-07-03,Robbery,1,1
+2026-07-03,Stolen Vehicle,4,7
+2026-07-03,Theft from Auto,4,16
+2026-07-04,Assault,3,4
+2026-07-04,Domestic Violence,5,7
+2026-07-04,Robbery,0,0
+2026-07-04,Stolen Vehicle,0,4
+2026-07-04,Theft from Auto,1,10
+2026-07-05,Assault,1,1
+2026-07-05,Domestic Violence,10,13
+2026-07-05,Robbery,0,0
+2026-07-05,Stolen Vehicle,3,5
+2026-07-05,Theft from Auto,1,4
+2026-07-06,Assault,1,2
+2026-07-06,Domestic Violence,3,5
+2026-07-06,Robbery,2,2
+2026-07-06,Stolen Vehicle,2,4
+2026-07-06,Theft from Auto,1,4
+2026-07-07,Assault,2,3
+2026-07-07,Domestic Violence,5,5
+2026-07-07,Robbery,1,1
+2026-07-07,Stolen Vehicle,4,10
+2026-07-07,Theft from Auto,5,14
+2026-07-08,Assault,6,8
+2026-07-08,Domestic Violence,0,0
+2026-07-08,Robbery,0,0
+2026-07-08,Stolen Vehicle,5,12
+2026-07-08,Theft from Auto,3,13
+2026-07-09,Assault,0,2
+2026-07-09,Domestic Violence,4,4
+2026-07-09,Robbery,0,0
+2026-07-09,Stolen Vehicle,7,13
+2026-07-09,Theft from Auto,5,17
+2026-07-10,Assault,3,4
+2026-07-10,Domestic Violence,3,3
+2026-07-10,Robbery,2,2
+2026-07-10,Stolen Vehicle,4,9
+2026-07-10,Theft from Auto,7,12
+2026-07-11,Assault,5,5
+2026-07-11,Domestic Violence,4,6
+2026-07-11,Robbery,0,0
+2026-07-11,Stolen Vehicle,7,12
+2026-07-11,Theft from Auto,5,11
+2026-07-12,Assault,4,7
+2026-07-12,Domestic Violence,7,9
+2026-07-12,Robbery,0,1
+2026-07-12,Stolen Vehicle,10,18
+2026-07-12,Theft from Auto,4,16
+2026-07-13,Assault,4,4
+2026-07-13,Domestic Violence,1,3
+2026-07-13,Robbery,2,2
+2026-07-13,Stolen Vehicle,4,7
+2026-07-13,Theft from Auto,12,24
+2026-07-14,Assault,1,1
+2026-07-14,Domestic Violence,2,3
+2026-07-14,Robbery,0,0
+2026-07-14,Stolen Vehicle,6,14
+2026-07-14,Theft from Auto,8,15
+2026-07-15,Assault,2,3
+2026-07-15,Domestic Violence,2,4
+2026-07-15,Robbery,0,0
+2026-07-15,Stolen Vehicle,2,10
+2026-07-15,Theft from Auto,5,10
+2026-07-16,Assault,1,2
+2026-07-16,Domestic Violence,1,1
+2026-07-16,Robbery,0,0
+2026-07-16,Stolen Vehicle,4,12
+2026-07-16,Theft from Auto,2,16
+2026-07-17,Assault,2,3
+2026-07-17,Domestic Violence,1,2
+2026-07-17,Robbery,3,3
+2026-07-17,Stolen Vehicle,7,11
+2026-07-17,Theft from Auto,2,16
+2026-07-18,Assault,4,5
+2026-07-18,Domestic Violence,6,6
+2026-07-18,Robbery,0,0
+2026-07-18,Stolen Vehicle,6,11
+2026-07-18,Theft from Auto,5,12
+2026-07-19,Assault,3,4
+2026-07-19,Domestic Violence,6,9
+2026-07-19,Robbery,0,0
+2026-07-19,Stolen Vehicle,6,12
+2026-07-19,Theft from Auto,5,11
+2026-07-20,Assault,1,3
+2026-07-20,Domestic Violence,3,5
+2026-07-20,Robbery,1,1
+2026-07-20,Stolen Vehicle,5,13
+2026-07-20,Theft from Auto,2,10
+2026-07-21,Assault,4,4
+2026-07-21,Domestic Violence,4,5
+2026-07-21,Robbery,4,4
+2026-07-21,Stolen Vehicle,12,20
+2026-07-21,Theft from Auto,1,8
+2026-07-22,Assault,1,2
+2026-07-22,Domestic Violence,3,3
+2026-07-22,Robbery,1,1
+2026-07-22,Stolen Vehicle,4,9
+2026-07-22,Theft from Auto,5,17
+2026-07-23,Assault,8,10
+2026-07-23,Domestic Violence,1,1
+2026-07-23,Robbery,2,2
+2026-07-23,Stolen Vehicle,1,9
+2026-07-23,Theft from Auto,3,14
+2026-07-24,Assault,2,2
+2026-07-24,Domestic Violence,1,1
+2026-07-24,Robbery,0,0
+2026-07-24,Stolen Vehicle,5,9
+2026-07-24,Theft from Auto,6,17
+2026-07-25,Assault,4,5
+2026-07-25,Domestic Violence,6,6
+2026-07-25,Robbery,0,0
+2026-07-25,Stolen Vehicle,2,9
+2026-07-25,Theft from Auto,5,19
+2026-07-26,Assault,1,1
+2026-07-26,Domestic Violence,6,6
+2026-07-26,Robbery,0,0
+2026-07-26,Stolen Vehicle,8,14
+2026-07-26,Theft from Auto,6,9
+2026-07-27,Assault,4,5
+2026-07-27,Domestic Violence,4,5
+2026-07-27,Robbery,0,0
+2026-07-27,Stolen Vehicle,6,13
+2026-07-27,Theft from Auto,3,13
+2026-07-28,Assault,2,2
+2026-07-28,Domestic Violence,3,3
+2026-07-28,Robbery,0,0
+2026-07-28,Stolen Vehicle,4,8
+2026-07-28,Theft from Auto,14,21
+2026-07-29,Assault,4,4
+2026-07-29,Domestic Violence,3,4
+2026-07-29,Robbery,2,2
+2026-07-29,Stolen Vehicle,4,8
+2026-07-29,Theft from Auto,4,21
+2026-07-30,Assault,3,3
+2026-07-30,Domestic Violence,3,3
+2026-07-30,Robbery,1,1
+2026-07-30,Stolen Vehicle,3,5
+2026-07-30,Theft from Auto,6,12
+2026-07-31,Assault,4,6
+2026-07-31,Domestic Violence,2,3
+2026-07-31,Robbery,1,1
+2026-07-31,Stolen Vehicle,3,11
+2026-07-31,Theft from Auto,4,13
+2026-08-01,Assault,3,4
+2026-08-01,Domestic Violence,3,5
+2026-08-01,Robbery,2,2
+2026-08-01,Stolen Vehicle,8,12
+2026-08-01,Theft from Auto,6,14
+2026-08-02,Assault,2,2
+2026-08-02,Domestic Violence,1,1
+2026-08-02,Robbery,2,2
+2026-08-02,Stolen Vehicle,7,9
+2026-08-02,Theft from Auto,2,6
+2026-08-03,Assault,3,5
+2026-08-03,Domestic Violence,3,3
+2026-08-03,Robbery,2,1
+2026-08-03,Stolen Vehicle,1,9
+2026-08-03,Theft from Auto,4,16
+2026-08-04,Assault,3,3
+2026-08-04,Domestic Violence,2,3
+2026-08-04,Robbery,2,2
+2026-08-04,Stolen Vehicle,2,9
+2026-08-04,Theft from Auto,35,26
+2026-08-05,Assault,0,0
+2026-08-05,Domestic Violence,2,3
+2026-08-05,Robbery,1,1
+2026-08-05,Stolen Vehicle,5,15
+2026-08-05,Theft from Auto,11,15
+2026-08-06,Assault,4,4
+2026-08-06,Domestic Violence,2,3
+2026-08-06,Robbery,1,1
+2026-08-06,Stolen Vehicle,4,10
+2026-08-06,Theft from Auto,7,13
+2026-08-07,Assault,4,4
+2026-08-07,Domestic Violence,3,5
+2026-08-07,Robbery,0,0
+2026-08-07,Stolen Vehicle,2,6
+2026-08-07,Theft from Auto,13,16
+2026-08-08,Assault,6,7
+2026-08-08,Domestic Violence,2,4
+2026-08-08,Robbery,1,1
+2026-08-08,Stolen Vehicle,4,8
+2026-08-08,Theft from Auto,9,18
+2026-08-09,Assault,2,2
+2026-08-09,Domestic Violence,9,9
+2026-08-09,Robbery,4,4
+2026-08-09,Stolen Vehicle,7,16
+2026-08-09,Theft from Auto,1,9
+2026-08-10,Assault,4,4
+2026-08-10,Domestic Violence,4,4
+2026-08-10,Robbery,0,0
+2026-08-10,Stolen Vehicle,4,12
+2026-08-10,Theft from Auto,3,8
+2026-08-11,Assault,1,1
+2026-08-11,Domestic Violence,3,3
+2026-08-11,Robbery,0,0
+2026-08-11,Stolen Vehicle,3,12
+2026-08-11,Theft from Auto,8,16
+2026-08-12,Assault,2,4
+2026-08-12,Domestic Violence,0,1
+2026-08-12,Robbery,0,0
+2026-08-12,Stolen Vehicle,3,6
+2026-08-12,Theft from Auto,5,6
+2026-08-13,Assault,2,2
+2026-08-13,Domestic Violence,4,5
+2026-08-13,Robbery,1,1
+2026-08-13,Stolen Vehicle,2,12
+2026-08-13,Theft from Auto,4,15
+2026-08-14,Assault,1,1
+2026-08-14,Domestic Violence,4,4
+2026-08-14,Robbery,3,4
+2026-08-14,Stolen Vehicle,6,12
+2026-08-14,Theft from Auto,4,11
+2026-08-15,Assault,3,3
+2026-08-15,Domestic Violence,3,4
+2026-08-15,Robbery,1,1
+2026-08-15,Stolen Vehicle,4,10
+2026-08-15,Theft from Auto,3,11
+2026-08-16,Assault,3,4
+2026-08-16,Domestic Violence,3,4
+2026-08-16,Robbery,0,0
+2026-08-16,Stolen Vehicle,4,9
+2026-08-16,Theft from Auto,2,8
+2026-08-17,Assault,3,5
+2026-08-17,Domestic Violence,4,4
+2026-08-17,Robbery,1,1
+2026-08-17,Stolen Vehicle,6,13
+2026-08-17,Theft from Auto,0,10
+2026-08-18,Assault,1,1
+2026-08-18,Domestic Violence,2,2
+2026-08-18,Robbery,2,1
+2026-08-18,Stolen Vehicle,2,11
+2026-08-18,Theft from Auto,1,6
+2026-08-19,Assault,3,3
+2026-08-19,Domestic Violence,3,4
+2026-08-19,Robbery,1,1
+2026-08-19,Stolen Vehicle,1,8
+2026-08-19,Theft from Auto,1,16
+2026-08-20,Assault,1,1
+2026-08-20,Domestic Violence,3,3
+2026-08-20,Robbery,0,0
+2026-08-20,Stolen Vehicle,9,14
+2026-08-20,Theft from Auto,5,13
+2026-08-21,Assault,7,8
+2026-08-21,Domestic Violence,1,3
+2026-08-21,Robbery,3,3
+2026-08-21,Stolen Vehicle,1,4
+2026-08-21,Theft from Auto,2,8
+2026-08-22,Assault,4,6
+2026-08-22,Domestic Violence,1,2
+2026-08-22,Robbery,0,0
+2026-08-22,Stolen Vehicle,6,7
+2026-08-22,Theft from Auto,3,14
+2026-08-23,Assault,4,4
+2026-08-23,Domestic Violence,3,3
+2026-08-23,Robbery,0,0
+2026-08-23,Stolen Vehicle,5,12
+2026-08-23,Theft from Auto,8,17
+2026-08-24,Assault,3,3
+2026-08-24,Domestic Violence,2,2
+2026-08-24,Robbery,1,1
+2026-08-24,Stolen Vehicle,0,5
+2026-08-24,Theft from Auto,5,6
+2026-08-25,Assault,3,3
+2026-08-25,Domestic Violence,10,10
+2026-08-25,Robbery,1,1
+2026-08-25,Stolen Vehicle,3,7
+2026-08-25,Theft from Auto,0,9
+2026-08-26,Assault,3,3
+2026-08-26,Domestic Violence,3,5
+2026-08-26,Robbery,3,4
+2026-08-26,Stolen Vehicle,5,8
+2026-08-26,Theft from Auto,5,9
+2026-08-27,Assault,4,3
+2026-08-27,Domestic Violence,7,8
+2026-08-27,Robbery,2,2
+2026-08-27,Stolen Vehicle,4,3
+2026-08-27,Theft from Auto,16,16
+2026-08-28,Assault,6,7
+2026-08-28,Domestic Violence,2,2
+2026-08-28,Robbery,1,1
+2026-08-28,Stolen Vehicle,5,8
+2026-08-28,Theft from Auto,10,11
+2026-08-29,Assault,3,4
+2026-08-29,Domestic Violence,7,6
+2026-08-29,Robbery,1,1
+2026-08-29,Stolen Vehicle,3,3
+2026-08-29,Theft from Auto,7,9
+2026-08-30,Assault,4,4
+2026-08-30,Domestic Violence,5,6
+2026-08-30,Robbery,1,1
+2026-08-30,Stolen Vehicle,1,4
+2026-08-30,Theft from Auto,3,11
+2026-08-31,Assault,6,6
+2026-08-31,Domestic Violence,2,2
+2026-08-31,Robbery,0,0
+2026-08-31,Stolen Vehicle,13,11
+2026-08-31,Theft from Auto,8,10
+2026-09-01,Assault,1,2
+2026-09-01,Domestic Violence,3,3
+2026-09-01,Robbery,0,0
+2026-09-01,Stolen Vehicle,6,10
+2026-09-01,Theft from Auto,9,11
+2026-09-02,Assault,7,7
+2026-09-02,Domestic Violence,1,3
+2026-09-02,Robbery,2,2
+2026-09-02,Stolen Vehicle,1,7
+2026-09-02,Theft from Auto,0,12
+2026-09-03,Assault,3,3
+2026-09-03,Domestic Violence,4,4
+2026-09-03,Robbery,1,1
+2026-09-03,Stolen Vehicle,2,7
+2026-09-03,Theft from Auto,1,8
+2026-09-04,Assault,5,4
+2026-09-04,Domestic Violence,2,4
+2026-09-04,Robbery,0,0
+2026-09-04,Stolen Vehicle,7,12
+2026-09-04,Theft from Auto,2,11
+2026-09-05,Assault,4,9
+2026-09-05,Domestic Violence,4,6
+2026-09-05,Robbery,1,1
+2026-09-05,Stolen Vehicle,5,12
+2026-09-05,Theft from Auto,6,17
+2026-09-06,Assault,6,8
+2026-09-06,Domestic Violence,3,5
+2026-09-06,Robbery,1,1
+2026-09-06,Stolen Vehicle,5,11
+2026-09-06,Theft from Auto,4,10
+2026-09-07,Assault,0,1
+2026-09-07,Domestic Violence,6,8
+2026-09-07,Robbery,1,1
+2026-09-07,Stolen Vehicle,6,12
+2026-09-07,Theft from Auto,3,9
+2026-09-08,Assault,5,5
+2026-09-08,Domestic Violence,2,2
+2026-09-08,Robbery,2,2
+2026-09-08,Stolen Vehicle,4,9
+2026-09-08,Theft from Auto,5,9
+2026-09-09,Assault,2,5
+2026-09-09,Domestic Violence,2,4
+2026-09-09,Robbery,1,2
+2026-09-09,Stolen Vehicle,10,18
+2026-09-09,Theft from Auto,2,13
+2026-09-10,Assault,3,3
+2026-09-10,Domestic Violence,1,2
+2026-09-10,Robbery,2,1
+2026-09-10,Stolen Vehicle,2,6
+2026-09-10,Theft from Auto,2,7
+2026-09-11,Assault,2,3
+2026-09-11,Domestic Violence,3,3
+2026-09-11,Robbery,0,0
+2026-09-11,Stolen Vehicle,3,9
+2026-09-11,Theft from Auto,2,6
+2026-09-12,Assault,6,7
+2026-09-12,Domestic Violence,2,4
+2026-09-12,Robbery,2,1
+2026-09-12,Stolen Vehicle,6,17
+2026-09-12,Theft from Auto,0,8
+2026-09-13,Assault,1,4
+2026-09-13,Domestic Violence,2,2
+2026-09-13,Robbery,1,2
+2026-09-13,Stolen Vehicle,6,10
+2026-09-13,Theft from Auto,3,2
+2026-09-14,Assault,3,3
+2026-09-14,Domestic Violence,3,4
+2026-09-14,Robbery,1,1
+2026-09-14,Stolen Vehicle,4,14
+2026-09-14,Theft from Auto,1,11
+2026-09-15,Assault,0,1
+2026-09-15,Domestic Violence,0,0
+2026-09-15,Robbery,0,0
+2026-09-15,Stolen Vehicle,3,12
+2026-09-15,Theft from Auto,3,9
+2026-09-16,Assault,4,4
+2026-09-16,Domestic Violence,4,5
+2026-09-16,Robbery,0,0
+2026-09-16,Stolen Vehicle,7,12
+2026-09-16,Theft from Auto,1,5
+2026-09-17,Assault,2,3
+2026-09-17,Domestic Violence,2,4
+2026-09-17,Robbery,0,1
+2026-09-17,Stolen Vehicle,6,5
+2026-09-17,Theft from Auto,5,7
+2026-09-18,Assault,4,4
+2026-09-18,Domestic Violence,3,4
+2026-09-18,Robbery,1,1
+2026-09-18,Stolen Vehicle,6,10
+2026-09-18,Theft from Auto,5,9
+2026-09-19,Assault,1,2
+2026-09-19,Domestic Violence,3,3
+2026-09-19,Robbery,2,2
+2026-09-19,Stolen Vehicle,2,9
+2026-09-19,Theft from Auto,1,9
+2026-09-20,Assault,3,4
+2026-09-20,Domestic Violence,2,3
+2026-09-20,Robbery,1,0
+2026-09-20,Stolen Vehicle,7,16
+2026-09-20,Theft from Auto,4,15
+2026-09-21,Assault,3,3
+2026-09-21,Domestic Violence,1,1
+2026-09-21,Robbery,0,0
+2026-09-21,Stolen Vehicle,6,11
+2026-09-21,Theft from Auto,6,10
+2026-09-22,Assault,2,2
+2026-09-22,Domestic Violence,4,5
+2026-09-22,Robbery,1,1
+2026-09-22,Stolen Vehicle,6,11
+2026-09-22,Theft from Auto,2,12
+2026-09-23,Assault,5,5
+2026-09-23,Domestic Violence,0,0
+2026-09-23,Robbery,0,0
+2026-09-23,Stolen Vehicle,6,11
+2026-09-23,Theft from Auto,4,11
+2026-09-24,Assault,6,6
+2026-09-24,Domestic Violence,4,5
+2026-09-24,Robbery,1,1
+2026-09-24,Stolen Vehicle,3,10
+2026-09-24,Theft from Auto,5,13
+2026-09-25,Assault,5,6
+2026-09-25,Domestic Violence,2,2
+2026-09-25,Robbery,2,2
+2026-09-25,Stolen Vehicle,3,13
+2026-09-25,Theft from Auto,6,13
+2026-09-26,Assault,2,2
+2026-09-26,Domestic Violence,1,2
+2026-09-26,Robbery,1,1
+2026-09-26,Stolen Vehicle,5,9
+2026-09-26,Theft from Auto,6,13
+2026-09-27,Assault,3,4
+2026-09-27,Domestic Violence,5,6
+2026-09-27,Robbery,1,1
+2026-09-27,Stolen Vehicle,2,6
+2026-09-27,Theft from Auto,1,7
+2026-09-28,Assault,5,8
+2026-09-28,Domestic Violence,4,4
+2026-09-28,Robbery,1,1
+2026-09-28,Stolen Vehicle,4,8
+2026-09-28,Theft from Auto,3,11
+2026-09-29,Assault,0,1
+2026-09-29,Domestic Violence,1,1
+2026-09-29,Robbery,1,1
+2026-09-29,Stolen Vehicle,3,15
+2026-09-29,Theft from Auto,4,16
+2026-09-30,Assault,3,3
+2026-09-30,Domestic Violence,3,4
+2026-09-30,Robbery,2,2
+2026-09-30,Stolen Vehicle,1,5
+2026-09-30,Theft from Auto,2,8
+2026-10-01,Assault,4,3
+2026-10-01,Domestic Violence,0,0
+2026-10-01,Robbery,2,2
+2026-10-01,Stolen Vehicle,3,8
+2026-10-01,Theft from Auto,6,13
+2026-10-02,Assault,6,7
+2026-10-02,Domestic Violence,3,3
+2026-10-02,Robbery,2,2
+2026-10-02,Stolen Vehicle,4,7
+2026-10-02,Theft from Auto,1,6
+2026-10-03,Assault,1,2
+2026-10-03,Domestic Violence,3,3
+2026-10-03,Robbery,0,0
+2026-10-03,Stolen Vehicle,4,8
+2026-10-03,Theft from Auto,3,13
+2026-10-04,Assault,7,6
+2026-10-04,Domestic Violence,5,6
+2026-10-04,Robbery,0,0
+2026-10-04,Stolen Vehicle,2,1
+2026-10-04,Theft from Auto,2,10
+2026-10-05,Assault,2,2
+2026-10-05,Domestic Violence,2,2
+2026-10-05,Robbery,0,0
+2026-10-05,Stolen Vehicle,10,14
+2026-10-05,Theft from Auto,4,19
+2026-10-06,Assault,3,3
+2026-10-06,Domestic Violence,4,4
+2026-10-06,Robbery,1,1
+2026-10-06,Stolen Vehicle,9,10
+2026-10-06,Theft from Auto,12,21
+2026-10-07,Assault,1,2
+2026-10-07,Domestic Violence,2,3
+2026-10-07,Robbery,1,1
+2026-10-07,Stolen Vehicle,1,8
+2026-10-07,Theft from Auto,5,10
+2026-10-08,Assault,3,5
+2026-10-08,Domestic Violence,2,3
+2026-10-08,Robbery,0,1
+2026-10-08,Stolen Vehicle,9,14
+2026-10-08,Theft from Auto,3,5
+2026-10-09,Assault,3,4
+2026-10-09,Domestic Violence,1,3
+2026-10-09,Robbery,0,0
+2026-10-09,Stolen Vehicle,4,15
+2026-10-09,Theft from Auto,3,7
+2026-10-10,Assault,3,3
+2026-10-10,Domestic Violence,3,3
+2026-10-10,Robbery,1,1
+2026-10-10,Stolen Vehicle,3,4
+2026-10-10,Theft from Auto,8,17
+2026-10-11,Assault,3,3
+2026-10-11,Domestic Violence,5,5
+2026-10-11,Robbery,2,2
+2026-10-11,Stolen Vehicle,5,12
+2026-10-11,Theft from Auto,1,8
+2026-10-12,Assault,4,6
+2026-10-12,Domestic Violence,2,2
+2026-10-12,Robbery,3,3
+2026-10-12,Stolen Vehicle,3,6
+2026-10-12,Theft from Auto,5,10
+2026-10-13,Assault,3,6
+2026-10-13,Domestic Violence,0,0
+2026-10-13,Robbery,0,0
+2026-10-13,Stolen Vehicle,1,9
+2026-10-13,Theft from Auto,3,11
+2026-10-14,Assault,8,12
+2026-10-14,Domestic Violence,2,4
+2026-10-14,Robbery,1,1
+2026-10-14,Stolen Vehicle,3,8
+2026-10-14,Theft from Auto,3,15
+2026-10-15,Assault,3,3
+2026-10-15,Domestic Violence,4,5
+2026-10-15,Robbery,0,0
+2026-10-15,Stolen Vehicle,3,9
+2026-10-15,Theft from Auto,3,8
+2026-10-16,Assault,3,4
+2026-10-16,Domestic Violence,1,3
+2026-10-16,Robbery,0,0
+2026-10-16,Stolen Vehicle,3,4
+2026-10-16,Theft from Auto,4,38
+2026-10-17,Assault,6,7
+2026-10-17,Domestic Violence,0,0
+2026-10-17,Robbery,2,2
+2026-10-17,Stolen Vehicle,2,10
+2026-10-17,Theft from Auto,14,22
+2026-10-18,Assault,5,6
+2026-10-18,Domestic Violence,4,6
+2026-10-18,Robbery,0,0
+2026-10-18,Stolen Vehicle,2,5
+2026-10-18,Theft from Auto,1,14
+2026-10-19,Assault,1,2
+2026-10-19,Domestic Violence,3,6
+2026-10-19,Robbery,1,1
+2026-10-19,Stolen Vehicle,6,8
+2026-10-19,Theft from Auto,1,9
+2026-10-20,Assault,2,4
+2026-10-20,Domestic Violence,2,2
+2026-10-20,Robbery,0,1
+2026-10-20,Stolen Vehicle,6,13
+2026-10-20,Theft from Auto,2,9
+2026-10-21,Assault,4,4
+2026-10-21,Domestic Violence,0,0
+2026-10-21,Robbery,2,2
+2026-10-21,Stolen Vehicle,4,12
+2026-10-21,Theft from Auto,6,19
+2026-10-22,Assault,5,6
+2026-10-22,Domestic Violence,4,4
+2026-10-22,Robbery,0,0
+2026-10-22,Stolen Vehicle,3,6
+2026-10-22,Theft from Auto,4,7
+2026-10-23,Assault,3,5
+2026-10-23,Domestic Violence,3,3
+2026-10-23,Robbery,0,0
+2026-10-23,Stolen Vehicle,3,7
+2026-10-23,Theft from Auto,4,10
+2026-10-24,Assault,3,3
+2026-10-24,Domestic Violence,3,4
+2026-10-24,Robbery,0,1
+2026-10-24,Stolen Vehicle,1,4
+2026-10-24,Theft from Auto,2,8
+2026-10-25,Assault,3,2
+2026-10-25,Domestic Violence,8,10
+2026-10-25,Robbery,1,1
+2026-10-25,Stolen Vehicle,1,5
+2026-10-25,Theft from Auto,2,9
+2026-10-26,Assault,5,5
+2026-10-26,Domestic Violence,2,2
+2026-10-26,Robbery,0,0
+2026-10-26,Stolen Vehicle,0,3
+2026-10-26,Theft from Auto,3,13
+2026-10-27,Assault,2,3
+2026-10-27,Domestic Violence,2,2
+2026-10-27,Robbery,1,1
+2026-10-27,Stolen Vehicle,7,15
+2026-10-27,Theft from Auto,2,8
+2026-10-28,Assault,4,4
+2026-10-28,Domestic Violence,2,2
+2026-10-28,Robbery,1,1
+2026-10-28,Stolen Vehicle,6,14
+2026-10-28,Theft from Auto,2,9
+2026-10-29,Assault,2,2
+2026-10-29,Domestic Violence,2,3
+2026-10-29,Robbery,2,3
+2026-10-29,Stolen Vehicle,6,11
+2026-10-29,Theft from Auto,0,14
+2026-10-30,Assault,4,4
+2026-10-30,Domestic Violence,1,2
+2026-10-30,Robbery,0,0
+2026-10-30,Stolen Vehicle,5,10
+2026-10-30,Theft from Auto,9,20
+2026-10-31,Assault,2,4
+2026-10-31,Domestic Violence,5,6
+2026-10-31,Robbery,3,3
+2026-10-31,Stolen Vehicle,4,7
+2026-10-31,Theft from Auto,4,14
+2026-11-01,Assault,4,4
+2026-11-01,Domestic Violence,0,0
+2026-11-01,Robbery,2,2
+2026-11-01,Stolen Vehicle,3,6
+2026-11-01,Theft from Auto,7,18
+2026-11-02,Assault,4,4
+2026-11-02,Domestic Violence,2,2
+2026-11-02,Robbery,0,0
+2026-11-02,Stolen Vehicle,4,8
+2026-11-02,Theft from Auto,2,11
+2026-11-03,Assault,4,5
+2026-11-03,Domestic Violence,2,4
+2026-11-03,Robbery,4,4
+2026-11-03,Stolen Vehicle,4,10
+2026-11-03,Theft from Auto,3,18
+2026-11-04,Assault,4,5
+2026-11-04,Domestic Violence,6,8
+2026-11-04,Robbery,2,2
+2026-11-04,Stolen Vehicle,1,6
+2026-11-04,Theft from Auto,6,14
+2026-11-05,Assault,5,6
+2026-11-05,Domestic Violence,2,2
+2026-11-05,Robbery,2,2
+2026-11-05,Stolen Vehicle,5,15
+2026-11-05,Theft from Auto,7,9
+2026-11-06,Assault,5,6
+2026-11-06,Domestic Violence,3,3
+2026-11-06,Robbery,1,1
+2026-11-06,Stolen Vehicle,5,14
+2026-11-06,Theft from Auto,6,11
+2026-11-07,Assault,2,2
+2026-11-07,Domestic Violence,5,6
+2026-11-07,Robbery,2,2
+2026-11-07,Stolen Vehicle,1,5
+2026-11-07,Theft from Auto,2,10
+2026-11-08,Assault,5,6
+2026-11-08,Domestic Violence,2,2
+2026-11-08,Robbery,1,1
+2026-11-08,Stolen Vehicle,2,12
+2026-11-08,Theft from Auto,3,15
+2026-11-09,Assault,1,1
+2026-11-09,Domestic Violence,5,6
+2026-11-09,Robbery,1,2
+2026-11-09,Stolen Vehicle,3,9
+2026-11-09,Theft from Auto,0,19
+2026-11-10,Assault,4,6
+2026-11-10,Domestic Violence,3,3
+2026-11-10,Robbery,3,3
+2026-11-10,Stolen Vehicle,4,7
+2026-11-10,Theft from Auto,3,16
+2026-11-11,Assault,2,2
+2026-11-11,Domestic Violence,2,2
+2026-11-11,Robbery,0,0
+2026-11-11,Stolen Vehicle,3,6
+2026-11-11,Theft from Auto,1,4
+2026-11-12,Assault,3,5
+2026-11-12,Domestic Violence,1,1
+2026-11-12,Robbery,2,2
+2026-11-12,Stolen Vehicle,4,11
+2026-11-12,Theft from Auto,1,14
+2026-11-13,Assault,2,3
+2026-11-13,Domestic Violence,3,3
+2026-11-13,Robbery,5,5
+2026-11-13,Stolen Vehicle,6,9
+2026-11-13,Theft from Auto,10,16
+2026-11-14,Assault,2,2
+2026-11-14,Domestic Violence,4,5
+2026-11-14,Robbery,2,2
+2026-11-14,Stolen Vehicle,3,8
+2026-11-14,Theft from Auto,3,13
+2026-11-15,Assault,5,8
+2026-11-15,Domestic Violence,3,3
+2026-11-15,Robbery,2,2
+2026-11-15,Stolen Vehicle,4,11
+2026-11-15,Theft from Auto,2,20
+2026-11-16,Assault,2,3
+2026-11-16,Domestic Violence,2,2
+2026-11-16,Robbery,1,0
+2026-11-16,Stolen Vehicle,2,12
+2026-11-16,Theft from Auto,2,11
+2026-11-17,Assault,2,3
+2026-11-17,Domestic Violence,1,2
+2026-11-17,Robbery,1,1
+2026-11-17,Stolen Vehicle,0,8
+2026-11-17,Theft from Auto,11,13
+2026-11-18,Assault,3,6
+2026-11-18,Domestic Violence,1,1
+2026-11-18,Robbery,3,4
+2026-11-18,Stolen Vehicle,3,9
+2026-11-18,Theft from Auto,3,8
+2026-11-19,Assault,2,4
+2026-11-19,Domestic Violence,4,4
+2026-11-19,Robbery,0,0
+2026-11-19,Stolen Vehicle,5,11
+2026-11-19,Theft from Auto,2,11
+2026-11-20,Assault,3,3
+2026-11-20,Domestic Violence,2,2
+2026-11-20,Robbery,0,0
+2026-11-20,Stolen Vehicle,6,15
+2026-11-20,Theft from Auto,6,20
+2026-11-21,Assault,3,4
+2026-11-21,Domestic Violence,3,4
+2026-11-21,Robbery,1,0
+2026-11-21,Stolen Vehicle,3,6
+2026-11-21,Theft from Auto,9,13
+2026-11-22,Assault,4,5
+2026-11-22,Domestic Violence,5,5
+2026-11-22,Robbery,0,0
+2026-11-22,Stolen Vehicle,4,9
+2026-11-22,Theft from Auto,2,6
+2026-11-23,Assault,3,3
+2026-11-23,Domestic Violence,2,2
+2026-11-23,Robbery,1,1
+2026-11-23,Stolen Vehicle,3,12
+2026-11-23,Theft from Auto,4,10
+2026-11-24,Assault,4,6
+2026-11-24,Domestic Violence,6,6
+2026-11-24,Robbery,0,0
+2026-11-24,Stolen Vehicle,2,9
+2026-11-24,Theft from Auto,6,14
+2026-11-25,Assault,1,2
+2026-11-25,Domestic Violence,2,2
+2026-11-25,Robbery,0,0
+2026-11-25,Stolen Vehicle,6,6
+2026-11-25,Theft from Auto,1,7
+2026-11-26,Assault,3,3
+2026-11-26,Domestic Violence,3,3
+2026-11-26,Robbery,0,0
+2026-11-26,Stolen Vehicle,1,3
+2026-11-26,Theft from Auto,0,2
+2026-11-27,Assault,4,5
+2026-11-27,Domestic Violence,6,6
+2026-11-27,Robbery,2,2
+2026-11-27,Stolen Vehicle,2,11
+2026-11-27,Theft from Auto,2,7
+2026-11-28,Assault,6,7
+2026-11-28,Domestic Violence,2,2
+2026-11-28,Robbery,2,2
+2026-11-28,Stolen Vehicle,6,15
+2026-11-28,Theft from Auto,7,13
+2026-11-29,Assault,4,4
+2026-11-29,Domestic Violence,3,3
+2026-11-29,Robbery,1,1
+2026-11-29,Stolen Vehicle,2,5
+2026-11-29,Theft from Auto,5,15
+2026-11-30,Assault,1,2
+2026-11-30,Domestic Violence,1,1
+2026-11-30,Robbery,1,1
+2026-11-30,Stolen Vehicle,5,11
+2026-11-30,Theft from Auto,4,16
