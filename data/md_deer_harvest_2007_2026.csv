@@ -1,0 +1,463 @@
+year,county,antlered,antlerless,total,source
+2007,Allegany,1399,823,2222,annual report
+2007,Anne Arundel,328,735,1063,annual report
+2007,Baltimore,538,1354,1892,annual report
+2007,Calvert,244,522,766,annual report
+2007,Caroline,422,942,1364,annual report
+2007,Carroll,857,1645,2502,annual report
+2007,Cecil,459,969,1428,annual report
+2007,Charles,703,1148,1851,annual report
+2007,Dorchester,948,1718,2666,annual report
+2007,Frederick,1316,2408,3724,annual report
+2007,Garrett,1500,872,2372,annual report
+2007,Harford,387,911,1298,annual report
+2007,Howard,233,495,728,annual report
+2007,Kent,507,1128,1635,annual report
+2007,Montgomery,443,1164,1607,annual report
+2007,Prince George's,325,632,957,annual report
+2007,Queen Anne's,575,1310,1885,annual report
+2007,Somerset,514,1291,1805,annual report
+2007,St. Mary's,487,979,1466,annual report
+2007,Talbot,451,1186,1637,annual report
+2007,Washington,1780,2986,4766,annual report
+2007,Wicomico,712,1405,2117,annual report
+2007,Worcester,933,2229,3162,annual report
+2008,Allegany,1322,950,2272,annual report
+2008,Anne Arundel,352,763,1115,annual report
+2008,Baltimore,601,1435,2036,annual report
+2008,Calvert,296,485,781,annual report
+2008,Caroline,361,942,1303,annual report
+2008,Carroll,931,1719,2650,annual report
+2008,Cecil,516,1100,1616,annual report
+2008,Charles,714,1266,1980,annual report
+2008,Dorchester,925,1619,2544,annual report
+2008,Frederick,1387,2588,3975,annual report
+2008,Garrett,1370,1175,2545,annual report
+2008,Harford,454,924,1378,annual report
+2008,Howard,248,576,824,annual report
+2008,Kent,519,1165,1684,annual report
+2008,Montgomery,539,1062,1601,annual report
+2008,Prince George's,389,686,1075,annual report
+2008,Queen Anne's,551,1374,1925,annual report
+2008,Somerset,387,1088,1475,annual report
+2008,St. Mary's,481,810,1291,annual report
+2008,Talbot,435,1194,1629,annual report
+2008,Washington,1609,2894,4503,annual report
+2008,Wicomico,541,1370,1911,annual report
+2008,Worcester,760,1964,2724,annual report
+2009,Allegany,1235,1061,2296,annual report
+2009,Anne Arundel,333,712,1045,annual report
+2009,Baltimore,575,1251,1826,annual report
+2009,Calvert,301,648,949,annual report
+2009,Caroline,384,852,1236,annual report
+2009,Carroll,796,1581,2377,annual report
+2009,Cecil,507,992,1499,annual report
+2009,Charles,732,1367,2099,annual report
+2009,Dorchester,1052,1822,2874,annual report
+2009,Frederick,1355,2699,4054,annual report
+2009,Garrett,1354,1159,2513,annual report
+2009,Harford,392,870,1262,annual report
+2009,Howard,217,501,718,annual report
+2009,Kent,528,1269,1797,annual report
+2009,Montgomery,479,1165,1644,annual report
+2009,Prince George's,343,637,980,annual report
+2009,Queen Anne's,576,1480,2056,annual report
+2009,Somerset,457,1035,1492,annual report
+2009,St. Mary's,559,1160,1719,annual report
+2009,Talbot,412,1206,1618,annual report
+2009,Washington,1516,2729,4245,annual report
+2009,Wicomico,585,1290,1875,annual report
+2009,Worcester,725,1932,2657,annual report
+2010,Allegany,855,645,1500,annual report
+2010,Anne Arundel,234,583,817,annual report
+2010,Baltimore,557,1343,1900,annual report
+2010,Calvert,202,502,704,annual report
+2010,Caroline,394,990,1384,annual report
+2010,Carroll,854,1759,2613,annual report
+2010,Cecil,485,990,1475,annual report
+2010,Charles,611,1267,1878,annual report
+2010,Dorchester,966,1716,2682,annual report
+2010,Frederick,1231,2447,3678,annual report
+2010,Garrett,1272,1088,2360,annual report
+2010,Harford,409,973,1382,annual report
+2010,Howard,243,558,801,annual report
+2010,Kent,463,1219,1682,annual report
+2010,Montgomery,467,1071,1538,annual report
+2010,Prince George's,291,613,904,annual report
+2010,Queen Anne's,558,1437,1995,annual report
+2010,Somerset,362,1135,1497,annual report
+2010,St. Mary's,394,910,1304,annual report
+2010,Talbot,361,1198,1559,annual report
+2010,Washington,1239,1645,2884,annual report
+2010,Wicomico,474,1304,1778,annual report
+2010,Worcester,679,1973,2652,annual report
+2011,Allegany,1090,836,1926,annual report
+2011,Anne Arundel,275,620,895,annual report
+2011,Baltimore,587,1287,1874,annual report
+2011,Calvert,245,549,794,annual report
+2011,Caroline,339,935,1274,annual report
+2011,Carroll,997,1901,2898,annual report
+2011,Cecil,487,1079,1566,annual report
+2011,Charles,552,1088,1640,annual report
+2011,Dorchester,917,1632,2549,annual report
+2011,Frederick,1378,2550,3928,annual report
+2011,Garrett,1161,1040,2201,annual report
+2011,Harford,383,888,1271,annual report
+2011,Howard,271,568,839,annual report
+2011,Kent,515,1220,1735,annual report
+2011,Montgomery,535,1117,1652,annual report
+2011,Prince George's,328,671,999,annual report
+2011,Queen Anne's,559,1437,1996,annual report
+2011,Somerset,357,986,1343,annual report
+2011,St. Mary's,384,845,1229,annual report
+2011,Talbot,421,1048,1469,annual report
+2011,Washington,1444,1686,3130,annual report
+2011,Wicomico,479,1369,1848,annual report
+2011,Worcester,589,1714,2303,annual report
+2012,Allegany,910,536,1446,annual report
+2012,Anne Arundel,279,554,833,annual report
+2012,Baltimore,501,984,1485,annual report
+2012,Calvert,179,425,604,annual report
+2012,Caroline,306,831,1137,annual report
+2012,Carroll,843,1531,2374,annual report
+2012,Cecil,446,906,1352,annual report
+2012,Charles,417,922,1339,annual report
+2012,Dorchester,855,1576,2431,annual report
+2012,Frederick,1207,2282,3489,annual report
+2012,Garrett,1172,711,1883,annual report
+2012,Harford,409,923,1332,annual report
+2012,Howard,206,452,658,annual report
+2012,Kent,469,1114,1583,annual report
+2012,Montgomery,527,1100,1627,annual report
+2012,Prince George's,278,594,872,annual report
+2012,Queen Anne's,492,1254,1746,annual report
+2012,Somerset,356,883,1239,annual report
+2012,St. Mary's,355,645,1000,annual report
+2012,Talbot,365,958,1323,annual report
+2012,Washington,1187,1435,2622,annual report
+2012,Wicomico,470,1192,1662,annual report
+2012,Worcester,569,1521,2090,annual report
+2013,Allegany,1059,681,1740,annual report
+2013,Anne Arundel,250,542,792,annual report
+2013,Baltimore,516,1138,1654,annual report
+2013,Calvert,237,562,799,annual report
+2013,Caroline,273,773,1046,annual report
+2013,Carroll,866,1735,2601,annual report
+2013,Cecil,429,977,1406,annual report
+2013,Charles,485,1008,1493,annual report
+2013,Dorchester,746,1460,2206,annual report
+2013,Frederick,1221,2229,3450,annual report
+2013,Garrett,991,751,1742,annual report
+2013,Harford,376,897,1273,annual report
+2013,Howard,238,503,741,annual report
+2013,Kent,430,1039,1469,annual report
+2013,Montgomery,521,1066,1587,annual report
+2013,Prince George's,286,578,864,annual report
+2013,Queen Anne's,485,1139,1624,annual report
+2013,Somerset,338,1000,1338,annual report
+2013,St. Mary's,342,740,1082,annual report
+2013,Talbot,345,1004,1349,annual report
+2013,Washington,1241,1495,2736,annual report
+2013,Wicomico,411,1124,1535,annual report
+2013,Worcester,485,1560,2045,annual report
+2014,Allegany,917,618,1535,annual report
+2014,Anne Arundel,211,548,759,annual report
+2014,Baltimore,359,904,1263,annual report
+2014,Calvert,152,355,507,annual report
+2014,Caroline,294,768,1062,annual report
+2014,Carroll,672,1685,2357,annual report
+2014,Cecil,407,1012,1419,annual report
+2014,Charles,363,835,1198,annual report
+2014,Dorchester,768,1658,2426,annual report
+2014,Frederick,995,2102,3097,annual report
+2014,Garrett,1096,891,1987,annual report
+2014,Harford,290,785,1075,annual report
+2014,Howard,140,418,558,annual report
+2014,Kent,405,1003,1408,annual report
+2014,Montgomery,432,989,1421,annual report
+2014,Prince George's,257,574,831,annual report
+2014,Queen Anne's,436,1196,1632,annual report
+2014,Somerset,300,974,1274,annual report
+2014,St. Mary's,231,630,861,annual report
+2014,Talbot,314,1013,1327,annual report
+2014,Washington,934,1331,2265,annual report
+2014,Wicomico,412,1181,1593,annual report
+2014,Worcester,525,1636,2161,annual report
+2015,Allegany,1079,495,1574,annual report
+2015,Anne Arundel,220,496,716,annual report
+2015,Baltimore,390,860,1250,annual report
+2015,Calvert,169,337,506,annual report
+2015,Caroline,304,844,1148,annual report
+2015,Carroll,712,1385,2097,annual report
+2015,Cecil,379,770,1149,annual report
+2015,Charles,362,676,1038,annual report
+2015,Dorchester,728,1369,2097,annual report
+2015,Frederick,1117,1924,3041,annual report
+2015,Garrett,1122,608,1730,annual report
+2015,Harford,269,710,979,annual report
+2015,Howard,181,364,545,annual report
+2015,Kent,360,811,1171,annual report
+2015,Montgomery,365,725,1090,annual report
+2015,Prince George's,246,470,716,annual report
+2015,Queen Anne's,421,1011,1432,annual report
+2015,Somerset,354,918,1272,annual report
+2015,St. Mary's,262,548,810,annual report
+2015,Talbot,318,930,1248,annual report
+2015,Washington,1079,1177,2256,annual report
+2015,Wicomico,403,1019,1422,annual report
+2015,Worcester,502,1515,2017,annual report
+2016,Allegany,863,561,1424,annual report
+2016,Anne Arundel,239,471,710,annual report
+2016,Baltimore,440,969,1409,annual report
+2016,Calvert,184,403,587,annual report
+2016,Caroline,447,1051,1498,annual report
+2016,Carroll,936,1571,2507,annual report
+2016,Cecil,428,903,1331,annual report
+2016,Charles,389,780,1169,annual report
+2016,Dorchester,862,1527,2389,annual report
+2016,Frederick,1299,2136,3435,annual report
+2016,Garrett,1186,804,1990,annual report
+2016,Harford,328,768,1096,annual report
+2016,Howard,182,396,578,annual report
+2016,Kent,521,1052,1573,annual report
+2016,Montgomery,435,779,1214,annual report
+2016,Prince George's,269,505,774,annual report
+2016,Queen Anne's,452,1184,1636,annual report
+2016,Somerset,383,938,1321,annual report
+2016,St. Mary's,288,649,937,annual report
+2016,Talbot,381,1075,1456,annual report
+2016,Washington,1014,1097,2111,annual report
+2016,Wicomico,530,1215,1745,annual report
+2016,Worcester,565,1547,2112,annual report
+2017,Allegany,1055,534,1589,annual report
+2017,Anne Arundel,247,474,721,annual report
+2017,Baltimore,491,1004,1495,annual report
+2017,Calvert,185,370,555,annual report
+2017,Caroline,385,946,1331,annual report
+2017,Carroll,929,1693,2622,annual report
+2017,Cecil,516,991,1507,annual report
+2017,Charles,387,814,1201,annual report
+2017,Dorchester,691,1205,1896,annual report
+2017,Frederick,1246,2248,3494,annual report
+2017,Garrett,1504,789,2293,annual report
+2017,Harford,381,717,1098,annual report
+2017,Howard,181,340,521,annual report
+2017,Kent,468,991,1459,annual report
+2017,Montgomery,416,801,1217,annual report
+2017,Prince George's,239,432,671,annual report
+2017,Queen Anne's,485,1240,1725,annual report
+2017,Somerset,318,859,1177,annual report
+2017,St. Mary's,250,605,855,annual report
+2017,Talbot,281,939,1220,annual report
+2017,Washington,1038,1098,2136,annual report
+2017,Wicomico,500,1227,1727,annual report
+2017,Worcester,574,1418,1992,annual report
+2018,Allegany,1095,628,1723,annual report
+2018,Anne Arundel,227,389,616,annual report
+2018,Baltimore,484,794,1278,annual report
+2018,Calvert,193,334,527,annual report
+2018,Caroline,416,907,1323,annual report
+2018,Carroll,1017,1334,2351,annual report
+2018,Cecil,545,977,1522,annual report
+2018,Charles,380,482,862,annual report
+2018,Dorchester,841,1158,1999,annual report
+2018,Frederick,1272,1701,2973,annual report
+2018,Garrett,1408,1007,2415,annual report
+2018,Harford,364,634,998,annual report
+2018,Howard,210,326,536,annual report
+2018,Kent,449,861,1310,annual report
+2018,Montgomery,365,516,881,annual report
+2018,Prince George's,252,370,622,annual report
+2018,Queen Anne's,479,905,1384,annual report
+2018,Somerset,366,643,1009,annual report
+2018,St. Mary's,250,407,657,annual report
+2018,Talbot,342,787,1129,annual report
+2018,Washington,1115,1061,2176,annual report
+2018,Wicomico,586,911,1497,annual report
+2018,Worcester,627,1216,1843,annual report
+2019,Allegany,735,348,1083,annual report
+2019,Anne Arundel,182,327,509,annual report
+2019,Baltimore,393,738,1131,annual report
+2019,Calvert,164,284,448,annual report
+2019,Caroline,312,839,1151,annual report
+2019,Carroll,745,1337,2082,annual report
+2019,Cecil,400,915,1315,annual report
+2019,Charles,370,579,949,annual report
+2019,Dorchester,661,1007,1668,annual report
+2019,Frederick,1017,1521,2538,annual report
+2019,Garrett,1134,650,1784,annual report
+2019,Harford,273,617,890,annual report
+2019,Howard,160,315,475,annual report
+2019,Kent,350,817,1167,annual report
+2019,Montgomery,280,485,765,annual report
+2019,Prince George's,227,363,590,annual report
+2019,Queen Anne's,381,851,1232,annual report
+2019,Somerset,258,777,1035,annual report
+2019,St. Mary's,250,400,650,annual report
+2019,Talbot,246,730,976,annual report
+2019,Washington,805,736,1541,annual report
+2019,Wicomico,421,979,1400,annual report
+2019,Worcester,494,1248,1742,annual report
+2020,Allegany,902,575,1477,annual report
+2020,Anne Arundel,139,319,458,annual report
+2020,Baltimore,441,901,1342,annual report
+2020,Calvert,158,358,516,annual report
+2020,Caroline,388,977,1365,annual report
+2020,Carroll,888,1590,2478,annual report
+2020,Cecil,397,924,1321,annual report
+2020,Charles,352,600,952,annual report
+2020,Dorchester,760,1214,1974,annual report
+2020,Frederick,1227,1910,3137,annual report
+2020,Garrett,1292,810,2102,annual report
+2020,Harford,314,714,1028,annual report
+2020,Howard,197,367,564,annual report
+2020,Kent,388,995,1383,annual report
+2020,Montgomery,344,588,932,annual report
+2020,Prince George's,225,303,528,annual report
+2020,Queen Anne's,382,1081,1463,annual report
+2020,Somerset,317,862,1179,annual report
+2020,St. Mary's,229,424,653,annual report
+2020,Talbot,253,757,1010,annual report
+2020,Washington,956,1041,1997,annual report
+2020,Wicomico,524,1195,1719,annual report
+2020,Worcester,576,1495,2071,annual report
+2021,Allegany,892,409,1301,annual report
+2021,Anne Arundel,179,289,468,annual report
+2021,Baltimore,377,763,1140,annual report
+2021,Calvert,162,274,436,annual report
+2021,Caroline,376,775,1151,annual report
+2021,Carroll,808,1155,1963,annual report
+2021,Cecil,385,782,1167,annual report
+2021,Charles,247,363,610,annual report
+2021,Dorchester,667,1082,1749,annual report
+2021,Frederick,1084,1403,2487,annual report
+2021,Garrett,1052,552,1604,annual report
+2021,Harford,295,657,952,annual report
+2021,Howard,188,293,481,annual report
+2021,Kent,329,909,1238,annual report
+2021,Montgomery,281,470,751,annual report
+2021,Prince George's,164,274,438,annual report
+2021,Queen Anne's,370,841,1211,annual report
+2021,Somerset,320,700,1020,annual report
+2021,St. Mary's,175,282,457,annual report
+2021,Talbot,240,704,944,annual report
+2021,Washington,856,792,1648,annual report
+2021,Wicomico,487,1069,1556,annual report
+2021,Worcester,564,1248,1812,annual report
+2022,Allegany,968,638,1606,annual report
+2022,Anne Arundel,193,268,461,annual report
+2022,Baltimore,493,753,1246,annual report
+2022,Calvert,173,299,472,annual report
+2022,Caroline,403,986,1389,annual report
+2022,Carroll,1035,1484,2519,annual report
+2022,Cecil,420,743,1163,annual report
+2022,Charles,381,479,860,annual report
+2022,Dorchester,751,1101,1852,annual report
+2022,Frederick,1257,1667,2924,annual report
+2022,Garrett,1301,736,2037,annual report
+2022,Harford,371,667,1038,annual report
+2022,Howard,213,305,518,annual report
+2022,Kent,358,921,1279,annual report
+2022,Montgomery,385,513,898,annual report
+2022,Prince George's,189,278,467,annual report
+2022,Queen Anne's,417,828,1245,annual report
+2022,Somerset,297,614,911,annual report
+2022,St. Mary's,261,339,600,annual report
+2022,Talbot,298,649,947,annual report
+2022,Washington,1014,941,1955,annual report
+2022,Wicomico,416,884,1300,annual report
+2022,Worcester,424,1049,1473,annual report
+2023,Allegany,856,486,1342,annual report
+2023,Anne Arundel,202,225,427,annual report
+2023,Baltimore,444,733,1177,annual report
+2023,Calvert,186,304,490,annual report
+2023,Caroline,398,848,1246,annual report
+2023,Carroll,1064,1463,2527,annual report
+2023,Cecil,407,718,1125,annual report
+2023,Charles,360,507,867,annual report
+2023,Dorchester,772,1156,1928,annual report
+2023,Frederick,1220,1594,2814,annual report
+2023,Garrett,1409,808,2217,annual report
+2023,Harford,331,592,923,annual report
+2023,Howard,175,323,498,annual report
+2023,Kent,466,779,1245,annual report
+2023,Montgomery,308,452,760,annual report
+2023,Prince George's,186,238,424,annual report
+2023,Queen Anne's,414,821,1235,annual report
+2023,Somerset,309,568,877,annual report
+2023,St. Mary's,255,385,640,annual report
+2023,Talbot,280,658,938,annual report
+2023,Washington,979,875,1854,annual report
+2023,Wicomico,499,858,1357,annual report
+2023,Worcester,508,893,1401,annual report
+2024,Allegany,869,713,1582,annual report
+2024,Anne Arundel,181,308,489,annual report
+2024,Baltimore,465,849,1314,annual report
+2024,Calvert,157,377,534,annual report
+2024,Caroline,350,1101,1451,annual report
+2024,Carroll,856,1496,2352,annual report
+2024,Cecil,362,837,1199,annual report
+2024,Charles,404,660,1064,annual report
+2024,Dorchester,746,1122,1868,annual report
+2024,Frederick,1106,1573,2679,annual report
+2024,Garrett,1452,1222,2674,annual report
+2024,Harford,353,798,1151,annual report
+2024,Howard,222,328,550,annual report
+2024,Kent,422,1009,1431,annual report
+2024,Montgomery,367,470,837,annual report
+2024,Prince George's,207,302,509,annual report
+2024,Queen Anne's,447,1138,1585,annual report
+2024,Somerset,313,671,984,annual report
+2024,St. Mary's,248,479,727,annual report
+2024,Talbot,300,820,1120,annual report
+2024,Washington,967,982,1949,annual report
+2024,Wicomico,437,867,1304,annual report
+2024,Worcester,506,1060,1566,annual report
+2025,Allegany,807,535,1342,news release
+2025,Anne Arundel,128,251,379,news release
+2025,Baltimore,452,770,1222,news release
+2025,Baltimore City,0,0,0,news release
+2025,Calvert,150,251,401,news release
+2025,Caroline,386,836,1222,news release
+2025,Carroll,830,1241,2071,news release
+2025,Cecil,401,698,1099,news release
+2025,Charles,252,500,752,news release
+2025,Dorchester,727,1046,1773,news release
+2025,Frederick,1086,1466,2552,news release
+2025,Garrett,1279,1021,2300,news release
+2025,Harford,317,634,951,news release
+2025,Howard,167,329,496,news release
+2025,Kent,413,932,1345,news release
+2025,Montgomery,307,478,785,news release
+2025,Prince George's,148,180,328,news release
+2025,Queen Anne's,474,1006,1480,news release
+2025,Somerset,270,689,959,news release
+2025,St. Mary's,219,414,633,news release
+2025,Talbot,248,679,927,news release
+2025,Washington,928,955,1883,news release
+2025,Wicomico,442,846,1288,news release
+2025,Worcester,507,925,1432,news release
+2026,Allegany,847,552,1399,news release
+2026,Anne Arundel,178,254,432,news release
+2026,Baltimore,524,777,1301,news release
+2026,Baltimore City,3,0,3,news release
+2026,Calvert,217,356,573,news release
+2026,Caroline,301,809,1110,news release
+2026,Carroll,857,1184,2041,news release
+2026,Cecil,365,610,975,news release
+2026,Charles,375,533,908,news release
+2026,Dorchester,705,1033,1738,news release
+2026,Frederick,1168,1264,2432,news release
+2026,Garrett,1339,860,2199,news release
+2026,Harford,368,639,1007,news release
+2026,Howard,194,291,485,news release
+2026,Kent,328,693,1021,news release
+2026,Montgomery,302,358,660,news release
+2026,Prince George's,167,289,456,news release
+2026,Queen Anne's,353,899,1252,news release
+2026,Somerset,290,582,872,news release
+2026,St. Mary's,254,509,763,news release
+2026,Talbot,220,600,820,news release
+2026,Washington,1029,839,1868,news release
+2026,Wicomico,456,827,1283,news release
+2026,Worcester,480,866,1346,news release
