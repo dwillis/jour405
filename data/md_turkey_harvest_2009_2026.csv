@@ -1,0 +1,415 @@
+year,county,turkeys
+2009,Allegany,342
+2009,Anne Arundel,39
+2009,Baltimore,19
+2009,Calvert,49
+2009,Caroline,105
+2009,Carroll,27
+2009,Cecil,29
+2009,Charles,186
+2009,Dorchester,236
+2009,Frederick,115
+2009,Garrett,364
+2009,Harford,68
+2009,Howard,5
+2009,Kent,85
+2009,Montgomery,53
+2009,Prince George's,73
+2009,Queen Anne's,124
+2009,Somerset,142
+2009,St. Mary's,84
+2009,Talbot,105
+2009,Washington,308
+2009,Wicomico,150
+2009,Worcester,202
+2010,Allegany,327
+2010,Anne Arundel,56
+2010,Baltimore,39
+2010,Calvert,35
+2010,Caroline,118
+2010,Carroll,20
+2010,Cecil,30
+2010,Charles,215
+2010,Dorchester,213
+2010,Frederick,113
+2010,Garrett,345
+2010,Harford,67
+2010,Howard,10
+2010,Kent,88
+2010,Montgomery,42
+2010,Prince George's,79
+2010,Queen Anne's,125
+2010,Somerset,106
+2010,St. Mary's,67
+2010,Talbot,110
+2010,Washington,303
+2010,Wicomico,148
+2010,Worcester,191
+2011,Allegany,287
+2011,Anne Arundel,38
+2011,Baltimore,25
+2011,Calvert,40
+2011,Caroline,132
+2011,Carroll,22
+2011,Cecil,34
+2011,Charles,222
+2011,Dorchester,210
+2011,Frederick,122
+2011,Garrett,339
+2011,Harford,69
+2011,Howard,16
+2011,Kent,97
+2011,Montgomery,47
+2011,Prince George's,79
+2011,Queen Anne's,114
+2011,Somerset,114
+2011,St. Mary's,83
+2011,Talbot,98
+2011,Washington,285
+2011,Wicomico,162
+2011,Worcester,191
+2012,Allegany,257
+2012,Anne Arundel,58
+2012,Baltimore,29
+2012,Calvert,50
+2012,Caroline,164
+2012,Carroll,30
+2012,Cecil,43
+2012,Charles,303
+2012,Dorchester,219
+2012,Frederick,140
+2012,Garrett,368
+2012,Harford,98
+2012,Howard,16
+2012,Kent,103
+2012,Montgomery,51
+2012,Prince George's,92
+2012,Queen Anne's,152
+2012,Somerset,122
+2012,St. Mary's,99
+2012,Talbot,102
+2012,Washington,292
+2012,Wicomico,152
+2012,Worcester,192
+2013,Allegany,269
+2013,Anne Arundel,82
+2013,Baltimore,37
+2013,Calvert,57
+2013,Caroline,142
+2013,Carroll,33
+2013,Cecil,55
+2013,Charles,270
+2013,Dorchester,245
+2013,Frederick,215
+2013,Garrett,386
+2013,Harford,110
+2013,Howard,16
+2013,Kent,118
+2013,Montgomery,82
+2013,Prince George's,78
+2013,Queen Anne's,159
+2013,Somerset,124
+2013,St. Mary's,127
+2013,Talbot,103
+2013,Washington,309
+2013,Wicomico,124
+2013,Worcester,203
+2014,Allegany,258
+2014,Anne Arundel,54
+2014,Baltimore,32
+2014,Calvert,59
+2014,Caroline,141
+2014,Carroll,45
+2014,Cecil,57
+2014,Charles,254
+2014,Dorchester,239
+2014,Frederick,193
+2014,Garrett,383
+2014,Harford,97
+2014,Howard,10
+2014,Kent,150
+2014,Montgomery,68
+2014,Prince George's,79
+2014,Queen Anne's,165
+2014,Somerset,120
+2014,St. Mary's,173
+2014,Talbot,83
+2014,Washington,343
+2014,Wicomico,146
+2014,Worcester,176
+2015,Allegany,298
+2015,Anne Arundel,62
+2015,Baltimore,35
+2015,Calvert,69
+2015,Caroline,159
+2015,Carroll,62
+2015,Cecil,67
+2015,Charles,253
+2015,Dorchester,252
+2015,Frederick,256
+2015,Garrett,421
+2015,Harford,102
+2015,Howard,16
+2015,Kent,164
+2015,Montgomery,97
+2015,Prince George's,87
+2015,Queen Anne's,183
+2015,Somerset,169
+2015,St. Mary's,193
+2015,Talbot,68
+2015,Washington,392
+2015,Wicomico,138
+2015,Worcester,224
+2016,Allegany,256
+2016,Anne Arundel,45
+2016,Baltimore,52
+2016,Calvert,73
+2016,Caroline,172
+2016,Carroll,76
+2016,Cecil,69
+2016,Charles,265
+2016,Dorchester,274
+2016,Frederick,299
+2016,Garrett,387
+2016,Harford,110
+2016,Howard,34
+2016,Kent,181
+2016,Montgomery,94
+2016,Prince George's,87
+2016,Queen Anne's,190
+2016,Somerset,150
+2016,St. Mary's,188
+2016,Talbot,88
+2016,Washington,355
+2016,Wicomico,206
+2016,Worcester,223
+2017,Allegany,293
+2017,Anne Arundel,58
+2017,Baltimore,51
+2017,Calvert,59
+2017,Caroline,149
+2017,Carroll,103
+2017,Cecil,87
+2017,Charles,320
+2017,Dorchester,303
+2017,Frederick,332
+2017,Garrett,429
+2017,Harford,127
+2017,Howard,24
+2017,Kent,174
+2017,Montgomery,135
+2017,Prince George's,91
+2017,Queen Anne's,160
+2017,Somerset,163
+2017,St. Mary's,202
+2017,Talbot,94
+2017,Washington,426
+2017,Wicomico,175
+2017,Worcester,220
+2018,Allegany,250
+2018,Anne Arundel,49
+2018,Baltimore,55
+2018,Calvert,76
+2018,Caroline,135
+2018,Carroll,103
+2018,Cecil,69
+2018,Charles,336
+2018,Dorchester,212
+2018,Frederick,313
+2018,Garrett,412
+2018,Harford,105
+2018,Howard,36
+2018,Kent,168
+2018,Montgomery,149
+2018,Prince George's,76
+2018,Queen Anne's,115
+2018,Somerset,145
+2018,St. Mary's,191
+2018,Talbot,80
+2018,Washington,459
+2018,Wicomico,139
+2018,Worcester,188
+2019,Allegany,278
+2019,Anne Arundel,74
+2019,Baltimore,56
+2019,Calvert,68
+2019,Caroline,152
+2019,Carroll,73
+2019,Cecil,89
+2019,Charles,348
+2019,Dorchester,221
+2019,Frederick,304
+2019,Garrett,429
+2019,Harford,124
+2019,Howard,33
+2019,Kent,166
+2019,Montgomery,135
+2019,Prince George's,105
+2019,Queen Anne's,145
+2019,Somerset,129
+2019,St. Mary's,188
+2019,Talbot,87
+2019,Washington,414
+2019,Wicomico,155
+2019,Worcester,229
+2020,Allegany,286
+2020,Anne Arundel,81
+2020,Baltimore,65
+2020,Calvert,82
+2020,Caroline,180
+2020,Carroll,93
+2020,Cecil,94
+2020,Charles,369
+2020,Dorchester,211
+2020,Frederick,348
+2020,Garrett,387
+2020,Harford,88
+2020,Howard,34
+2020,Kent,206
+2020,Montgomery,162
+2020,Prince George's,109
+2020,Queen Anne's,144
+2020,Somerset,171
+2020,St. Mary's,226
+2020,Talbot,95
+2020,Washington,439
+2020,Wicomico,193
+2020,Worcester,240
+2021,Allegany,266
+2021,Anne Arundel,64
+2021,Baltimore,53
+2021,Calvert,58
+2021,Caroline,149
+2021,Carroll,104
+2021,Cecil,80
+2021,Charles,353
+2021,Dorchester,197
+2021,Frederick,281
+2021,Garrett,374
+2021,Harford,104
+2021,Howard,35
+2021,Kent,151
+2021,Montgomery,154
+2021,Prince George's,99
+2021,Queen Anne's,120
+2021,Somerset,180
+2021,St. Mary's,187
+2021,Talbot,80
+2021,Washington,345
+2021,Wicomico,181
+2021,Worcester,295
+2022,Allegany,282
+2022,Anne Arundel,85
+2022,Baltimore,82
+2022,Calvert,72
+2022,Caroline,168
+2022,Carroll,94
+2022,Cecil,67
+2022,Charles,334
+2022,Dorchester,170
+2022,Frederick,343
+2022,Garrett,436
+2022,Harford,91
+2022,Howard,51
+2022,Kent,160
+2022,Montgomery,164
+2022,Prince George's,115
+2022,Queen Anne's,144
+2022,Somerset,176
+2022,St. Mary's,204
+2022,Talbot,84
+2022,Washington,400
+2022,Wicomico,193
+2022,Worcester,293
+2023,Allegany,483
+2023,Anne Arundel,136
+2023,Baltimore,101
+2023,Calvert,99
+2023,Caroline,174
+2023,Carroll,132
+2023,Cecil,95
+2023,Charles,445
+2023,Dorchester,180
+2023,Frederick,391
+2023,Garrett,579
+2023,Harford,128
+2023,Howard,61
+2023,Kent,184
+2023,Montgomery,206
+2023,Prince George's,164
+2023,Queen Anne's,170
+2023,Somerset,199
+2023,St. Mary's,253
+2023,Talbot,96
+2023,Washington,515
+2023,Wicomico,215
+2023,Worcester,350
+2024,Allegany,345
+2024,Anne Arundel,106
+2024,Baltimore,89
+2024,Calvert,107
+2024,Caroline,151
+2024,Carroll,125
+2024,Cecil,86
+2024,Charles,472
+2024,Dorchester,211
+2024,Frederick,322
+2024,Garrett,546
+2024,Harford,105
+2024,Howard,40
+2024,Kent,130
+2024,Montgomery,150
+2024,Prince George's,135
+2024,Queen Anne's,191
+2024,Somerset,202
+2024,St. Mary's,226
+2024,Talbot,95
+2024,Washington,445
+2024,Wicomico,238
+2024,Worcester,442
+2025,Allegany,314
+2025,Anne Arundel,118
+2025,Baltimore,71
+2025,Calvert,101
+2025,Caroline,162
+2025,Carroll,118
+2025,Cecil,112
+2025,Charles,445
+2025,Dorchester,226
+2025,Frederick,281
+2025,Garrett,506
+2025,Harford,98
+2025,Howard,43
+2025,Kent,184
+2025,Montgomery,121
+2025,Prince George's,129
+2025,Queen Anne's,186
+2025,Somerset,175
+2025,St. Mary's,282
+2025,Talbot,119
+2025,Washington,406
+2025,Wicomico,254
+2025,Worcester,400
+2026,Allegany,372
+2026,Anne Arundel,101
+2026,Baltimore,85
+2026,Calvert,100
+2026,Caroline,192
+2026,Carroll,130
+2026,Cecil,130
+2026,Charles,452
+2026,Dorchester,216
+2026,Frederick,294
+2026,Garrett,542
+2026,Harford,108
+2026,Howard,46
+2026,Kent,193
+2026,Montgomery,137
+2026,Prince George's,123
+2026,Queen Anne's,240
+2026,Somerset,184
+2026,St. Mary's,293
+2026,Talbot,102
+2026,Washington,382
+2026,Wicomico,242
+2026,Worcester,430
