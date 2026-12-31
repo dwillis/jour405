@@ -1,0 +1,726 @@
+year,group,county,pct_change
+1999,2,Allegany,8.4
+1999,2,Anne Arundel,5.7
+1999,2,Baltimore,5.1
+1999,2,Baltimore City,2.8
+1999,2,Calvert,3.6
+1999,2,Caroline,8.6
+1999,2,Carroll,6.4
+1999,2,Cecil,5.0
+1999,2,Charles,2.5
+1999,2,Dorchester,4.3
+1999,2,Frederick,1.9
+1999,2,Garrett,10.0
+1999,2,Harford,5.7
+1999,2,Howard,5.2
+1999,2,Kent,-0.6
+1999,2,Montgomery,2.7
+1999,2,Prince George's,0.6
+1999,2,Queen Anne's,7.3
+1999,2,Somerset,1.6
+1999,2,St. Mary's,6.5
+1999,2,Talbot,8.1
+1999,2,Washington,4.6
+1999,2,Wicomico,8.5
+1999,2,Worcester,3.2
+1999,2,Maryland,3.8
+2000,3,Allegany,4.2
+2000,3,Anne Arundel,8.7
+2000,3,Baltimore,4.1
+2000,3,Baltimore City,7.3
+2000,3,Calvert,6.0
+2000,3,Caroline,5.3
+2000,3,Carroll,6.0
+2000,3,Cecil,6.7
+2000,3,Charles,3.7
+2000,3,Dorchester,16.8
+2000,3,Frederick,5.0
+2000,3,Garrett,7.6
+2000,3,Harford,4.2
+2000,3,Howard,6.6
+2000,3,Kent,4.0
+2000,3,Montgomery,6.4
+2000,3,Prince George's,1.9
+2000,3,Queen Anne's,8.7
+2000,3,Somerset,4.8
+2000,3,St. Mary's,4.3
+2000,3,Talbot,11.5
+2000,3,Washington,6.8
+2000,3,Wicomico,6.4
+2000,3,Worcester,6.2
+2000,3,Maryland,5.7
+2001,1,Allegany,5.8
+2001,1,Anne Arundel,14.8
+2001,1,Baltimore,6.2
+2001,1,Baltimore City,10.3
+2001,1,Calvert,8.6
+2001,1,Caroline,8.5
+2001,1,Carroll,7.9
+2001,1,Cecil,9.2
+2001,1,Charles,6.6
+2001,1,Dorchester,8.9
+2001,1,Frederick,8.8
+2001,1,Garrett,8.2
+2001,1,Harford,9.6
+2001,1,Howard,10.4
+2001,1,Kent,17.7
+2001,1,Montgomery,13.5
+2001,1,Prince George's,4.8
+2001,1,Queen Anne's,16.8
+2001,1,Somerset,5.8
+2001,1,St. Mary's,6.5
+2001,1,Talbot,14.8
+2001,1,Washington,6.7
+2001,1,Wicomico,5.2
+2001,1,Worcester,17.4
+2001,1,Maryland,10.1
+2002,2,Allegany,6.2
+2002,2,Anne Arundel,20.4
+2002,2,Baltimore,12.1
+2002,2,Baltimore City,6.1
+2002,2,Calvert,14.3
+2002,2,Caroline,12.1
+2002,2,Carroll,11.7
+2002,2,Cecil,13.4
+2002,2,Charles,11.3
+2002,2,Dorchester,15.8
+2002,2,Frederick,13.0
+2002,2,Garrett,19.4
+2002,2,Harford,12.8
+2002,2,Howard,20.1
+2002,2,Kent,17.4
+2002,2,Montgomery,21.8
+2002,2,Prince George's,13.8
+2002,2,Queen Anne's,18.3
+2002,2,Somerset,6.9
+2002,2,St. Mary's,8.5
+2002,2,Talbot,33.6
+2002,2,Washington,7.1
+2002,2,Wicomico,6.8
+2002,2,Worcester,18.0
+2002,2,Maryland,15.9
+2003,3,Allegany,9.3
+2003,3,Anne Arundel,37.0
+2003,3,Baltimore,11.2
+2003,3,Baltimore City,23.0
+2003,3,Calvert,17.6
+2003,3,Caroline,13.3
+2003,3,Carroll,15.8
+2003,3,Cecil,17.4
+2003,3,Charles,17.9
+2003,3,Dorchester,12.3
+2003,3,Frederick,18.1
+2003,3,Garrett,22.2
+2003,3,Harford,14.4
+2003,3,Howard,29.0
+2003,3,Kent,20.7
+2003,3,Montgomery,36.3
+2003,3,Prince George's,16.4
+2003,3,Queen Anne's,38.6
+2003,3,Somerset,17.0
+2003,3,St. Mary's,9.7
+2003,3,Talbot,34.9
+2003,3,Washington,11.1
+2003,3,Wicomico,12.7
+2003,3,Worcester,70.6
+2003,3,Maryland,26.4
+2004,1,Allegany,10.6
+2004,1,Anne Arundel,49.0
+2004,1,Baltimore,19.3
+2004,1,Baltimore City,18.5
+2004,1,Calvert,29.7
+2004,1,Caroline,25.0
+2004,1,Carroll,35.9
+2004,1,Cecil,20.5
+2004,1,Charles,27.5
+2004,1,Dorchester,19.4
+2004,1,Frederick,33.5
+2004,1,Garrett,11.1
+2004,1,Harford,25.5
+2004,1,Howard,39.3
+2004,1,Kent,30.6
+2004,1,Montgomery,51.8
+2004,1,Prince George's,32.8
+2004,1,Queen Anne's,40.9
+2004,1,Somerset,17.1
+2004,1,St. Mary's,19.1
+2004,1,Talbot,31.3
+2004,1,Washington,21.4
+2004,1,Wicomico,16.9
+2004,1,Worcester,55.5
+2004,1,Maryland,36.0
+2005,2,Allegany,10.6
+2005,2,Anne Arundel,47.6
+2005,2,Baltimore,38.1
+2005,2,Baltimore City,21.6
+2005,2,Calvert,50.4
+2005,2,Caroline,38.9
+2005,2,Carroll,42.2
+2005,2,Cecil,33.1
+2005,2,Charles,47.2
+2005,2,Dorchester,32.5
+2005,2,Frederick,56.0
+2005,2,Garrett,39.2
+2005,2,Harford,37.6
+2005,2,Howard,48.5
+2005,2,Kent,46.5
+2005,2,Montgomery,65.0
+2005,2,Prince George's,40.1
+2005,2,Queen Anne's,48.3
+2005,2,Somerset,49.5
+2005,2,St. Mary's,37.2
+2005,2,Talbot,47.9
+2005,2,Washington,32.4
+2005,2,Wicomico,21.3
+2005,2,Worcester,26.7
+2005,2,Maryland,46.6
+2006,3,Allegany,21.4
+2006,3,Anne Arundel,65.9
+2006,3,Baltimore,53.4
+2006,3,Baltimore City,45.6
+2006,3,Calvert,71.7
+2006,3,Caroline,49.7
+2006,3,Carroll,54.0
+2006,3,Cecil,56.7
+2006,3,Charles,70.2
+2006,3,Dorchester,60.8
+2006,3,Frederick,60.9
+2006,3,Garrett,47.6
+2006,3,Harford,48.2
+2006,3,Howard,58.7
+2006,3,Kent,36.8
+2006,3,Montgomery,63.3
+2006,3,Prince George's,60.6
+2006,3,Queen Anne's,58.7
+2006,3,Somerset,65.0
+2006,3,St. Mary's,57.2
+2006,3,Talbot,53.5
+2006,3,Washington,58.6
+2006,3,Wicomico,40.2
+2006,3,Worcester,78.9
+2006,3,Maryland,60.2
+2007,1,Allegany,43.3
+2007,1,Anne Arundel,55.4
+2007,1,Baltimore,64.8
+2007,1,Baltimore City,58.5
+2007,1,Calvert,69.7
+2007,1,Caroline,73.6
+2007,1,Carroll,56.9
+2007,1,Cecil,54.0
+2007,1,Charles,62.6
+2007,1,Dorchester,58.5
+2007,1,Frederick,52.2
+2007,1,Garrett,38.3
+2007,1,Harford,55.5
+2007,1,Howard,50.3
+2007,1,Kent,65.2
+2007,1,Montgomery,43.4
+2007,1,Prince George's,79.5
+2007,1,Queen Anne's,50.1
+2007,1,Somerset,79.6
+2007,1,St. Mary's,84.3
+2007,1,Talbot,54.8
+2007,1,Washington,64.7
+2007,1,Wicomico,53.2
+2007,1,Worcester,54.1
+2007,1,Maryland,56.1
+2008,2,Allegany,34.5
+2008,2,Anne Arundel,34.9
+2008,2,Baltimore,32.6
+2008,2,Baltimore City,75.0
+2008,2,Calvert,38.3
+2008,2,Caroline,40.6
+2008,2,Carroll,37.4
+2008,2,Cecil,33.3
+2008,2,Charles,41.4
+2008,2,Dorchester,34.5
+2008,2,Frederick,27.4
+2008,2,Garrett,29.0
+2008,2,Harford,38.6
+2008,2,Howard,24.2
+2008,2,Kent,37.3
+2008,2,Montgomery,16.2
+2008,2,Prince George's,51.6
+2008,2,Queen Anne's,36.8
+2008,2,Somerset,45.5
+2008,2,St. Mary's,49.0
+2008,2,Talbot,42.7
+2008,2,Washington,40.2
+2008,2,Wicomico,40.6
+2008,2,Worcester,33.3
+2008,2,Maryland,33.2
+2009,3,Allegany,16.8
+2009,3,Anne Arundel,-0.3
+2009,3,Baltimore,13.3
+2009,3,Baltimore City,20.9
+2009,3,Calvert,3.1
+2009,3,Caroline,13.4
+2009,3,Carroll,5.1
+2009,3,Cecil,2.5
+2009,3,Charles,-4.6
+2009,3,Dorchester,6.8
+2009,3,Frederick,-4.7
+2009,3,Garrett,8.5
+2009,3,Harford,9.0
+2009,3,Howard,-2.3
+2009,3,Kent,13.5
+2009,3,Montgomery,-10.6
+2009,3,Prince George's,14.6
+2009,3,Queen Anne's,7.2
+2009,3,Somerset,4.4
+2009,3,St. Mary's,8.2
+2009,3,Talbot,13.6
+2009,3,Washington,3.0
+2009,3,Wicomico,5.1
+2009,3,Worcester,-12.7
+2009,3,Maryland,0.8
+2010,1,Allegany,0.4
+2010,1,Anne Arundel,-17.9
+2010,1,Baltimore,-13.2
+2010,1,Baltimore City,-2.6
+2010,1,Calvert,-15.1
+2010,1,Caroline,-15.6
+2010,1,Carroll,-19.2
+2010,1,Cecil,-11.0
+2010,1,Charles,-19.8
+2010,1,Dorchester,-9.9
+2010,1,Frederick,-22.0
+2010,1,Garrett,0.0
+2010,1,Harford,-14.3
+2010,1,Howard,-19.8
+2010,1,Kent,-10.3
+2010,1,Montgomery,-17.0
+2010,1,Prince George's,-18.4
+2010,1,Queen Anne's,-12.4
+2010,1,Somerset,-10.6
+2010,1,St. Mary's,-15.5
+2010,1,Talbot,-9.0
+2010,1,Washington,-18.4
+2010,1,Wicomico,-15.6
+2010,1,Worcester,-20.0
+2010,1,Maryland,-16.1
+2011,2,Allegany,-4.5
+2011,2,Anne Arundel,-16.6
+2011,2,Baltimore,-13.6
+2011,2,Baltimore City,-8.7
+2011,2,Calvert,-20.7
+2011,2,Caroline,-18.8
+2011,2,Carroll,-19.6
+2011,2,Cecil,-20.0
+2011,2,Charles,-26.6
+2011,2,Dorchester,-21.4
+2011,2,Frederick,-24.1
+2011,2,Garrett,-2.4
+2011,2,Harford,-15.3
+2011,2,Howard,-18.8
+2011,2,Kent,-12.5
+2011,2,Montgomery,-14.5
+2011,2,Prince George's,-28.7
+2011,2,Queen Anne's,-18.6
+2011,2,Somerset,-18.5
+2011,2,St. Mary's,-16.0
+2011,2,Talbot,-15.0
+2011,2,Washington,-18.3
+2011,2,Wicomico,-20.1
+2011,2,Worcester,-14.9
+2011,2,Maryland,-17.9
+2012,3,Allegany,-5.3
+2012,3,Anne Arundel,-12.6
+2012,3,Baltimore,-14.5
+2012,3,Baltimore City,-6.8
+2012,3,Calvert,-16.1
+2012,3,Caroline,-18.9
+2012,3,Carroll,-15.4
+2012,3,Cecil,-15.4
+2012,3,Charles,-15.2
+2012,3,Dorchester,-10.8
+2012,3,Frederick,-18.8
+2012,3,Garrett,-14.7
+2012,3,Harford,-5.8
+2012,3,Howard,-8.7
+2012,3,Kent,-9.0
+2012,3,Montgomery,-8.6
+2012,3,Prince George's,-24.8
+2012,3,Queen Anne's,-13.7
+2012,3,Somerset,-20.6
+2012,3,St. Mary's,-9.6
+2012,3,Talbot,-15.3
+2012,3,Washington,-9.0
+2012,3,Wicomico,-20.2
+2012,3,Worcester,-17.4
+2012,3,Maryland,-13.0
+2013,1,Allegany,-2.4
+2013,1,Anne Arundel,-1.9
+2013,1,Baltimore,-8.1
+2013,1,Baltimore City,-3.1
+2013,1,Calvert,-11.4
+2013,1,Caroline,-15.7
+2013,1,Carroll,-3.8
+2013,1,Cecil,-10.4
+2013,1,Charles,-6.8
+2013,1,Dorchester,-11.7
+2013,1,Frederick,-2.2
+2013,1,Garrett,-3.6
+2013,1,Harford,-6.5
+2013,1,Howard,2.5
+2013,1,Kent,-6.0
+2013,1,Montgomery,4.1
+2013,1,Prince George's,-10.6
+2013,1,Queen Anne's,-9.0
+2013,1,Somerset,-11.5
+2013,1,St. Mary's,-7.9
+2013,1,Talbot,-11.5
+2013,1,Washington,-6.9
+2013,1,Wicomico,-17.4
+2013,1,Worcester,-14.3
+2013,1,Maryland,-3.6
+2014,2,Allegany,-2.8
+2014,2,Anne Arundel,9.9
+2014,2,Baltimore,1.2
+2014,2,Baltimore City,7.0
+2014,2,Calvert,-2.9
+2014,2,Caroline,-3.6
+2014,2,Carroll,-3.0
+2014,2,Cecil,-2.3
+2014,2,Charles,-4.2
+2014,2,Dorchester,-7.9
+2014,2,Frederick,4.0
+2014,2,Garrett,-14.0
+2014,2,Harford,1.6
+2014,2,Howard,8.1
+2014,2,Kent,-5.5
+2014,2,Montgomery,11.0
+2014,2,Prince George's,5.3
+2014,2,Queen Anne's,-10.3
+2014,2,Somerset,-13.3
+2014,2,St. Mary's,-2.2
+2014,2,Talbot,-11.4
+2014,2,Washington,-3.0
+2014,2,Wicomico,-6.2
+2014,2,Worcester,-7.8
+2014,2,Maryland,4.7
+2015,3,Allegany,-0.4
+2015,3,Anne Arundel,10.8
+2015,3,Baltimore,6.4
+2015,3,Baltimore City,9.6
+2015,3,Calvert,0.8
+2015,3,Caroline,-2.8
+2015,3,Carroll,4.1
+2015,3,Cecil,3.9
+2015,3,Charles,3.3
+2015,3,Dorchester,-0.8
+2015,3,Frederick,11.2
+2015,3,Garrett,-2.8
+2015,3,Harford,3.1
+2015,3,Howard,10.5
+2015,3,Kent,-0.7
+2015,3,Montgomery,18.7
+2015,3,Prince George's,19.5
+2015,3,Queen Anne's,1.2
+2015,3,Somerset,3.1
+2015,3,St. Mary's,1.5
+2015,3,Talbot,-7.1
+2015,3,Washington,5.5
+2015,3,Wicomico,2.6
+2015,3,Worcester,2.2
+2015,3,Maryland,10.8
+2016,1,Allegany,1.3
+2016,1,Anne Arundel,11.5
+2016,1,Baltimore,12.4
+2016,1,Baltimore City,10.9
+2016,1,Calvert,3.9
+2016,1,Caroline,0.5
+2016,1,Carroll,6.0
+2016,1,Cecil,1.1
+2016,1,Charles,12.4
+2016,1,Dorchester,-1.4
+2016,1,Frederick,9.3
+2016,1,Garrett,1.5
+2016,1,Harford,3.2
+2016,1,Howard,9.0
+2016,1,Kent,-1.6
+2016,1,Montgomery,11.1
+2016,1,Prince George's,24.7
+2016,1,Queen Anne's,7.7
+2016,1,Somerset,-5.2
+2016,1,St. Mary's,0.8
+2016,1,Talbot,1.7
+2016,1,Washington,4.3
+2016,1,Wicomico,3.5
+2016,1,Worcester,9.4
+2016,1,Maryland,10.9
+2017,2,Allegany,-0.2
+2017,2,Anne Arundel,12.4
+2017,2,Baltimore,8.5
+2017,2,Baltimore City,6.2
+2017,2,Calvert,3.8
+2017,2,Caroline,-0.8
+2017,2,Carroll,5.3
+2017,2,Cecil,6.1
+2017,2,Charles,8.3
+2017,2,Dorchester,2.1
+2017,2,Frederick,6.3
+2017,2,Garrett,0.1
+2017,2,Harford,6.0
+2017,2,Howard,6.1
+2017,2,Kent,-0.2
+2017,2,Montgomery,7.8
+2017,2,Prince George's,13.5
+2017,2,Queen Anne's,3.6
+2017,2,Somerset,-6.4
+2017,2,St. Mary's,0.5
+2017,2,Talbot,-0.5
+2017,2,Washington,2.2
+2017,2,Wicomico,6.4
+2017,2,Worcester,4.1
+2017,2,Maryland,8.2
+2018,3,Allegany,0.4
+2018,3,Anne Arundel,8.9
+2018,3,Baltimore,6.6
+2018,3,Baltimore City,3.6
+2018,3,Calvert,4.0
+2018,3,Caroline,7.0
+2018,3,Carroll,7.1
+2018,3,Cecil,6.0
+2018,3,Charles,5.6
+2018,3,Dorchester,-5.1
+2018,3,Frederick,6.2
+2018,3,Garrett,0.2
+2018,3,Harford,4.5
+2018,3,Howard,5.9
+2018,3,Kent,2.2
+2018,3,Montgomery,8.4
+2018,3,Prince George's,17.5
+2018,3,Queen Anne's,8.6
+2018,3,Somerset,0.5
+2018,3,St. Mary's,2.2
+2018,3,Talbot,-1.6
+2018,3,Washington,4.0
+2018,3,Wicomico,6.0
+2018,3,Worcester,4.3
+2018,3,Maryland,7.7
+2019,1,Allegany,2.4
+2019,1,Anne Arundel,7.9
+2019,1,Baltimore,10.9
+2019,1,Baltimore City,8.4
+2019,1,Calvert,7.0
+2019,1,Caroline,11.5
+2019,1,Carroll,8.0
+2019,1,Cecil,9.5
+2019,1,Charles,12.2
+2019,1,Dorchester,7.6
+2019,1,Frederick,10.0
+2019,1,Garrett,3.7
+2019,1,Harford,5.8
+2019,1,Howard,8.5
+2019,1,Kent,2.3
+2019,1,Montgomery,6.9
+2019,1,Prince George's,16.8
+2019,1,Queen Anne's,3.8
+2019,1,Somerset,0.9
+2019,1,St. Mary's,6.2
+2019,1,Talbot,3.9
+2019,1,Washington,6.6
+2019,1,Wicomico,11.0
+2019,1,Worcester,9.4
+2019,1,Maryland,9.1
+2020,2,Allegany,3.2
+2020,2,Anne Arundel,10.8
+2020,2,Baltimore,8.1
+2020,2,Baltimore City,9.1
+2020,2,Calvert,7.4
+2020,2,Caroline,6.8
+2020,2,Carroll,6.2
+2020,2,Cecil,9.2
+2020,2,Charles,7.3
+2020,2,Dorchester,7.9
+2020,2,Frederick,9.8
+2020,2,Garrett,4.0
+2020,2,Harford,5.6
+2020,2,Howard,8.3
+2020,2,Kent,1.6
+2020,2,Montgomery,7.6
+2020,2,Prince George's,13.3
+2020,2,Queen Anne's,6.9
+2020,2,Somerset,1.2
+2020,2,St. Mary's,6.9
+2020,2,Talbot,5.6
+2020,2,Washington,6.2
+2020,2,Wicomico,11.2
+2020,2,Worcester,4.7
+2020,2,Maryland,8.9
+2021,3,Allegany,5.2
+2021,3,Anne Arundel,6.0
+2021,3,Baltimore,7.2
+2021,3,Baltimore City,4.1
+2021,3,Calvert,7.0
+2021,3,Caroline,8.9
+2021,3,Carroll,7.8
+2021,3,Cecil,5.8
+2021,3,Charles,8.6
+2021,3,Dorchester,5.0
+2021,3,Frederick,11.0
+2021,3,Garrett,7.1
+2021,3,Harford,6.3
+2021,3,Howard,9.3
+2021,3,Kent,4.3
+2021,3,Montgomery,9.2
+2021,3,Prince George's,13.4
+2021,3,Queen Anne's,3.0
+2021,3,Somerset,5.4
+2021,3,St. Mary's,9.4
+2021,3,Talbot,2.4
+2021,3,Washington,6.8
+2021,3,Wicomico,10.1
+2021,3,Worcester,2.1
+2021,3,Maryland,8.1
+2022,1,Allegany,10.7
+2022,1,Anne Arundel,7.9
+2022,1,Baltimore,11.1
+2022,1,Baltimore City,6.6
+2022,1,Calvert,11.7
+2022,1,Caroline,17.3
+2022,1,Carroll,12.9
+2022,1,Cecil,6.8
+2022,1,Charles,23.4
+2022,1,Dorchester,11.8
+2022,1,Frederick,18.4
+2022,1,Garrett,10.0
+2022,1,Harford,9.6
+2022,1,Howard,10.8
+2022,1,Kent,4.5
+2022,1,Montgomery,11.1
+2022,1,Prince George's,15.8
+2022,1,Queen Anne's,12.1
+2022,1,Somerset,12.8
+2022,1,St. Mary's,14.3
+2022,1,Talbot,6.2
+2022,1,Washington,14.5
+2022,1,Wicomico,18.5
+2022,1,Worcester,16.5
+2022,1,Maryland,12.0
+2023,2,Allegany,23.5
+2023,2,Anne Arundel,17.4
+2023,2,Baltimore,16.4
+2023,2,Baltimore City,21.6
+2023,2,Calvert,18.9
+2023,2,Caroline,23.6
+2023,2,Carroll,23.9
+2023,2,Cecil,20.7
+2023,2,Charles,29.4
+2023,2,Dorchester,21.1
+2023,2,Frederick,29.5
+2023,2,Garrett,50.8
+2023,2,Harford,16.0
+2023,2,Howard,20.4
+2023,2,Kent,15.1
+2023,2,Montgomery,19.7
+2023,2,Prince George's,22.7
+2023,2,Queen Anne's,24.2
+2023,2,Somerset,40.3
+2023,2,St. Mary's,17.8
+2023,2,Talbot,18.4
+2023,2,Washington,26.6
+2023,2,Wicomico,24.5
+2023,2,Worcester,30.8
+2023,2,Maryland,20.6
+2024,3,Allegany,24.4
+2024,3,Anne Arundel,22.0
+2024,3,Baltimore,23.3
+2024,3,Baltimore City,17.9
+2024,3,Calvert,24.9
+2024,3,Caroline,26.6
+2024,3,Carroll,23.5
+2024,3,Cecil,22.0
+2024,3,Charles,26.2
+2024,3,Dorchester,21.0
+2024,3,Frederick,30.8
+2024,3,Garrett,44.2
+2024,3,Harford,22.0
+2024,3,Howard,20.5
+2024,3,Kent,19.3
+2024,3,Montgomery,21.0
+2024,3,Prince George's,23.0
+2024,3,Queen Anne's,25.2
+2024,3,Somerset,40.5
+2024,3,St. Mary's,25.9
+2024,3,Talbot,18.4
+2024,3,Washington,29.1
+2024,3,Wicomico,32.4
+2024,3,Worcester,46.1
+2024,3,Maryland,23.4
+2025,1,Allegany,31.0
+2025,1,Anne Arundel,22.0
+2025,1,Baltimore,22.6
+2025,1,Baltimore City,17.4
+2025,1,Calvert,19.4
+2025,1,Caroline,22.6
+2025,1,Carroll,21.4
+2025,1,Cecil,24.2
+2025,1,Charles,11.9
+2025,1,Dorchester,23.2
+2025,1,Frederick,28.6
+2025,1,Garrett,23.6
+2025,1,Harford,19.8
+2025,1,Howard,19.5
+2025,1,Kent,19.0
+2025,1,Montgomery,17.7
+2025,1,Prince George's,16.1
+2025,1,Queen Anne's,21.6
+2025,1,Somerset,32.0
+2025,1,St. Mary's,18.1
+2025,1,Talbot,22.3
+2025,1,Washington,29.3
+2025,1,Wicomico,27.4
+2025,1,Worcester,27.0
+2025,1,Maryland,20.1
+2026,2,Allegany,13.8
+2026,2,Anne Arundel,15.1
+2026,2,Baltimore,12.1
+2026,2,Baltimore City,10.5
+2026,2,Calvert,9.0
+2026,2,Caroline,11.6
+2026,2,Carroll,15.8
+2026,2,Cecil,15.0
+2026,2,Charles,12.5
+2026,2,Dorchester,11.0
+2026,2,Frederick,16.6
+2026,2,Garrett,8.6
+2026,2,Harford,10.7
+2026,2,Howard,14.8
+2026,2,Kent,7.3
+2026,2,Montgomery,12.2
+2026,2,Prince George's,10.3
+2026,2,Queen Anne's,15.8
+2026,2,Somerset,9.5
+2026,2,St. Mary's,10.7
+2026,2,Talbot,18.4
+2026,2,Washington,19.5
+2026,2,Wicomico,16.1
+2026,2,Worcester,10.1
+2026,2,Maryland,12.7
+2027,3,Allegany,14.4
+2027,3,Anne Arundel,19.9
+2027,3,Baltimore,8.2
+2027,3,Baltimore City,13.2
+2027,3,Calvert,7.0
+2027,3,Caroline,15.2
+2027,3,Carroll,12.7
+2027,3,Cecil,12.8
+2027,3,Charles,7.8
+2027,3,Dorchester,14.3
+2027,3,Frederick,11.7
+2027,3,Garrett,4.6
+2027,3,Harford,9.1
+2027,3,Howard,8.7
+2027,3,Kent,9.9
+2027,3,Montgomery,9.0
+2027,3,Prince George's,7.9
+2027,3,Queen Anne's,12.3
+2027,3,Somerset,4.8
+2027,3,St. Mary's,11.1
+2027,3,Talbot,7.3
+2027,3,Washington,9.9
+2027,3,Wicomico,12.1
+2027,3,Worcester,7.2
+2027,3,Maryland,10.5
